@@ -1,28 +1,24 @@
-# MASTER — shared GPR / Publisher Effect
+# MASTER index — canonical shared GPR / Publisher Effect
 
-- Parent: POINT-0/GOLDEN → CURRENT-145 → sole active NEXT-051.
-- Connection ID: `PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001`.
-- Canonical GPR: MAIN repository `future-ai-palang-footprint`; this repository is a role-bound copy on the same root.
-- Status: proposal mirror only; no live cross-repository transfer is claimed.
+This file is a navigation pointer only. It is not a second GPR contract, connection, root, queue, switch or authority.
 
-## Repository role
+- Sole root: `POINT-0/GOLDEN`
+- Sole queue: `NEXT-051`
+- Canonical GPR contract: [MAIN shared bidirectional transfer contract](../architecture/GPR/PALANG-GPR-SHARED-BIDIRECTIONAL-TRANSFER-CONTRACT-001.md)
+- Common root charter: [POINT-0/GOLDEN / common-root charter](../0.0/anchors/PALANG-ROOT-COMMON-OWNER-PL-BIRTH-20261202-001.md)
+- POINT-STAR anchor: [reversible movement point](../0.0/anchors/PALANG-0.0-POINT-STAR-20261202-001.md)
+- Reversible-step model: [POINT-STAR engine](../architecture/POINT-MOVEMENT/POINT-STAR-REVERSIBLE-STEP-ENGINE-001.md)
+- PL daily task engine: [PL/GPR daily engine](../architecture/GPR/PALANG-PL-GPR-DAILY-TASK-ENGINE-001.md)
+- Living task register: [MAIN Issue #218](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/issues/218)
 
-MASTER is the foundational reference mirror on the same POINT-0/GOLDEN root. MAIN remains the mother/operational canonical GPR location; this MASTER copy does not create a second authority.
+## One bridge, two data directions, one shared switch
 
-## One bridge, two directions, one switch
+The sole Publisher Effect is identified by the existing Connection ID:
 
-`POINT-0/GOLDEN ↔ MAIN ↔ TIME ↔ PR-PL ↔ GPR ↔ TASK ENGINE`
+`PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001`
 
-The only bridge is **Publisher Effect**. OUT and IN share the same Connection ID and one ON/OFF state. No endpoint-specific bridge, direct side-channel sync, second root, or parallel task queue is allowed. Time adds event anchors only; it does not create a new root or connection.
+OUT carries owner-scoped work to an authorized endpoint. IN returns results, PR proposals, tests, evidence and recovery receipts. Both share the same ON/OFF state. Authority remains one-way from owner/root; return data does not grant authority.
 
-## Error and recovery
+OFF is the safe model default: both transfer directions and PR→PL acceptance are blocked. Proposal preparation and read-only inspection may continue. ON is available only through the owner's trusted authorization for one exact task/PR head, scope, endpoint and expiry. Any ambiguity or mismatch is ERROR_OFF. No host or automation self-approves, self-merges or restores ON.
 
-Any mismatch with the immutable source, incorrect interpretation/search, wrong endpoint/ref/SHA, missing or invalid output, failed test, missing receipt, or failed independent read-back is ERROR and sets the shared route OFF. OFF stops both directions and preserves evidence. Restore ON on the same connection only after correction, relevant positive/negative tests, exact-SHA read-back, and recovery verification.
-
-## Owner boundary
-
-A PR is a proposal, not acceptance. PR → PL and canonical promotion require explicit owner approval. No AI host, automation, or repository role may self-promote or bypass the owner gate. Any external host is admitted only when selected by the owner and identified by provider, AI-account username, and owner-assigned host code.
-
-## Truth boundary
-
-This document records the same shared architecture role. It does not activate a live Publisher Effect, transfer data between repositories, or prove production recovery.
+For current semantics, evidence and status, always re-read the canonical MAIN links above. This MASTER file is only a locator and sanitized mirror; it does not claim live Publisher Effect activation or cross-repository transfer.
