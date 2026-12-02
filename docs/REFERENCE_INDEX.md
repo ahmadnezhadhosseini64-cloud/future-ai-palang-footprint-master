@@ -1,17 +1,19 @@
-# MASTER reference index — POINT-0/GOLDEN mirrors
+# MASTER reference index — POINT-0/GOLDEN and POINT-STAR
 
-This index points to sanitized, owner-governed foundational references. MAIN is canonical; MASTER is a reference mirror, not a second authority.
+MAIN is the canonical mother repository. MASTER is a sanitized foundational mirror only.
 
 - [Common root and owner/PL role charter](0.0/anchors/PALANG-ROOT-COMMON-OWNER-PL-BIRTH-20261202-001.md)
+- [POINT-STAR child anchor](0.0/anchors/PALANG-0.0-POINT-STAR-20261202-001.md)
+- [Reversible PR↔PL movement engine](architecture/POINT-MOVEMENT/POINT-STAR-REVERSIBLE-STEP-ENGINE-001.md)
+- [Outage/reconnect and external-agent boundary](architecture/POINT-MOVEMENT/POINT-STAR-OUTAGE-AGENT-BOUNDARY-001.md)
+- [Outage/agent exact-head CI receipt](architecture/POINT-MOVEMENT/POINT-STAR-OUTAGE-AGENT-CI-RECEIPT-20261202-001.md)
 - [Shared GPR bidirectional transfer contract](architecture/GPR/PALANG-GPR-SHARED-BIDIRECTIONAL-TRANSFER-CONTRACT-001.md)
 - [PL daily task-engine operating model](architecture/GPR/PALANG-PL-GPR-DAILY-TASK-ENGINE-001.md)
-- [POINT-STAR child anchor](0.0/anchors/PALANG-0.0-POINT-STAR-20261202-001.md)
-- [POINT-STAR reversible-step engine](architecture/POINT-MOVEMENT/POINT-STAR-REVERSIBLE-STEP-ENGINE-001.md)
-- [EVT-0326 sanitized event reference](architecture/BEHAVIOR-TRACE/EVT-0326-OWNER-POINT-STAR-REVERSIBLE-STEP-2026-12-02.md)
-- [TIME-BINDING-EVT-0326](architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0326-POINT-STAR-2026-12-02.md)
+- [Sanitized EVT-0327 clarification pointer](architecture/BEHAVIOR-TRACE/EVT-0327-OWNER-POINT-STAR-OUTAGE-AGENT-CLARIFICATION-2026-12-02.md)
+- [TIME-BINDING-EVT-0327](architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0327-POINT-STAR-OUTAGE-2026-12-02.md)
+- [MAIN Issue #218 — sole living task register](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/issues/218)
 
-Canonical lineage: POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → shared GPR.
+Lineage: POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR.
 Connection ID: PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001.
-The initial movement model is OFF. Public MASTER contains no privileged credentials or raw private host data.
-
-- [POINT-STAR Copy2 exact-head CI receipt](architecture/POINT-MOVEMENT/POINT-STAR-COPY2-CI-RECEIPT-20261202-001.md) — run 46831149895, 34/34 tests PASS on exact PR #26 head.
+Default model mode: OFF. Live production state: NOT VERIFIED.
+No raw owner prompt, credentials, private RAHM payloads or host secrets are carried here.
