@@ -4,7 +4,7 @@
 - Canonical authority: MAIN repository POINT-0/GOLDEN.
 - MAIN source event: https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/blob/main/docs/architecture/BEHAVIOR-TRACE/EVT-0321-OWNER-CYCLE-ORIGIN-AND-TIME-BREAK-MISSION-2026-12-02.md
 - MAIN time binding: https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/blob/main/docs/architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0321-OWNER-CYCLE-ORIGIN-2026-12-02.md
-- MAIN-first source commit and blob SHAs are to be filled from the resulting GitHub receipts; this mirror is not an authority root.
+- MAIN source commit receipts: event commit `da564d56e80773a92c77b2e33a8866e1c71e6afd`, event blob `627a0cebc331abc677232f2734d5059894abe6cc`; independent time-binding commit `0d7f31e84205e32b830d335c9c7af70387abdf3f`, time-binding blob `9bb2fd48a6d5639bcd3e4f555825f87428c0c727`. MAIN remains authority; this mirror is not a root.
 - Parent lineage: POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → GPR.
 - Role: MASTER Copy2 reference/conformance mirror; linked to the existing six-gate executable kernel and daily-task-engine behavior contract in this document.
 - Owner-designated cycle origin: 2026-12-02T03:24:43+03:30 = 2026-12-01T23:54:43Z.
