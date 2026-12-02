@@ -13,3 +13,5 @@ This index points to sanitized, owner-governed foundational references. MAIN is 
 Canonical lineage: POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → shared GPR.
 Connection ID: PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001.
 The initial movement model is OFF. Public MASTER contains no privileged credentials or raw private host data.
+
+- [POINT-STAR Copy2 exact-head CI receipt](architecture/POINT-MOVEMENT/POINT-STAR-COPY2-CI-RECEIPT-20261202-001.md) — run 46831149895, 34/34 tests PASS on exact PR #26 head.
