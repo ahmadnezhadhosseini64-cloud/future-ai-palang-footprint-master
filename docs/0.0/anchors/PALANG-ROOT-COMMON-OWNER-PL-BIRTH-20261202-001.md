@@ -72,3 +72,13 @@ The foundation is closed as the current baseline and remains open to owner-direc
 This anchor records the architecture, identity, task lifecycle, and time binding. It does not claim an autonomous daily scheduler, live Publisher Effect, runtime ON/OFF enforcement, real cross-repository OUT/IN transfer, or external-host execution has passed. Those become complete only with exact-SHA tests, receipts, independent read-back, and recovery evidence.
 
 **Owner / architect:** احمد نژادحسینی
+
+
+## POINT-STAR / EVT-0326 mirror binding — 2026-12-02
+
+- Child point: [PALANG-POINT-STAR-20261202-001](PALANG-0.0-POINT-STAR-20261202-001.md).
+- Derived reversible-step model: [POINT-STAR engine](../../architecture/POINT-MOVEMENT/POINT-STAR-REVERSIBLE-STEP-ENGINE-001.md).
+- Time anchor: [TIME-BINDING-EVT-0326](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0326-POINT-STAR-2026-12-02.md).
+- Parent remains POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → existing GPR and the single Publisher Effect Connection ID.
+- This is a mirror of the canonical MAIN child point, not another root or queue. Public MASTER carries only the sanitized event reference; the full raw owner input remains in private MAIN.
+- Initial model mode OFF; live production ON/OFF is NOT VERIFIED. Owner selection is required for PR→PL and restoration of ON.
