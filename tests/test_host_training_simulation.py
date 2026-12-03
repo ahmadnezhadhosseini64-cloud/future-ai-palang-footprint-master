@@ -29,8 +29,9 @@ class MasterHostTrainingTests(unittest.TestCase):
         with self.assertRaises(GateError): self.lab.message_2(actor=OWNER,approved=True,mission=m)
     def test_path_traversal_and_control_paths_rejected(self):
         for p in ("../../MAIN/README.md",".github/workflows/a.yml","workspace/%2e%2e/main.txt","/etc/passwd"):
-            self.lab.message_1(identity()); m=mission(); m["allowed_paths"]=[p]
-            with self.subTest(path=p), self.assertRaises(GateError): self.lab.message_2(actor=OWNER,approved=True,mission=m)
+            lab=HostTraining()
+            lab.message_1(identity()); m=mission(); m["allowed_paths"]=[p]
+            with self.subTest(path=p), self.assertRaises(GateError): lab.message_2(actor=OWNER,approved=True,mission=m)
     def test_host_can_prepare_only_copy3_pr_proposal(self):
         r=self.proposal(); self.assertEqual(r["repo"],COPY3); self.assertFalse(r["authenticated"]); self.assertFalse(r["private_access"]); self.assertFalse(r["main_write"])
     def test_host_cannot_expand_paths_after_message_2(self):
