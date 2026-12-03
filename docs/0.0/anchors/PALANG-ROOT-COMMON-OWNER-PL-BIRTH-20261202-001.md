@@ -190,3 +190,5 @@ Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a
 - Palang Yaar is both technical supervisor/auditor and the simulated new host for training. The self-host receipt remains DECLARED_NOT_AUTHENTICATED and independent_host=false; it never counts as a genuine second host.
 - The Copy3 open proposal policy is mirrored at [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](../architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md).
 - MAIN changes only after the owner's exact-head review and explicit decision. No automatic PR→PL, merge, or promotion is implied.
+
+- Sanitized Behavior Observatory / host-training contract: [GOAL-INTERACTION-DELIVERY-CONTINUITY-001](../architecture/BEHAVIOR-OBSERVATORY/GOAL-INTERACTION-DELIVERY-CONTINUITY-001.md). Raw IN/OUT remains private RAHM-only.
