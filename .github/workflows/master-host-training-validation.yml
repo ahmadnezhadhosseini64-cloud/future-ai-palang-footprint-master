@@ -1,0 +1,52 @@
+name: MASTER Host Training and Reference Validation
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: master-host-training-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  exact-master-candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout exact MASTER proposal head
+        uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Assert exact HEAD and repository
+        shell: bash
+        env:
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$EXPECTED_HEAD"
+          test "$GITHUB_REPOSITORY" = "ahmadnezhadhosseini64-cloud/future-ai-palang-footprint-master"
+          echo "MASTER_EXACT_HEAD=$EXPECTED_HEAD"
+      - name: Set up Python
+        uses: actions/setup-python@42375524e23c412d93fb67b49958b491fce71c38
+        with:
+          python-version: "3.12"
+      - name: Validate MASTER role and training assets
+        run: python tools/validate_master_host_readiness.py
+      - name: Run fresh-host, owner-gate and cold-start tests
+        run: python -m unittest discover -s tests -p 'test_host_training_simulation.py' -v
+      - name: Confirm no production or owner authority is simulated
+        shell: bash
+        run: |
+          set -euo pipefail
+          grep -q "independent_host=false" docs/architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md
+          grep -q "only after the owner's review" docs/architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md
+          echo "LIVE_GPR=NOT_VERIFIED"
+          echo "REAL_SECOND_HOST=NOT_PROVEN"
+          echo "MAIN_PROMOTION=OWNER_ONLY"
