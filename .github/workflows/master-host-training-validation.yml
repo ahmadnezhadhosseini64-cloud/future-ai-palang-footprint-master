@@ -41,6 +41,8 @@ jobs:
         run: python tools/validate_master_host_readiness.py
       - name: Run fresh-host, owner-gate and cold-start tests
         run: python -m unittest discover -s tests -p 'test_host_training_simulation.py' -v
+      - name: Verify exact RAHM Copy3 extraction snapshot in MASTER
+        run: python -m unittest discover -s tests -p 'test_rahm_copy3_master_snapshot.py' -v
       - name: Confirm no production or owner authority is simulated
         shell: bash
         run: |
