@@ -102,3 +102,16 @@ Receipt: [POINT-STAR ERROR_OFF/path hardening exact-head CI](../POINT-MOVEMENT/P
 - Every completed task returns a pinned package containing event/time links, parent root and NEXT-051, repository role/ref, exact commit and blob SHAs, tests/CI, independent read-back, known limitations, recovery pointer, and recommended next action.
 - When a genuine owner decision is needed, show the preferred decision form with exact target PR/head SHA and the unfilled `APPROVE / HOLD / REJECT` field. Never fill it in as the owner.
 - No extra queue, Connection ID, Publisher Effect, or switch is created. Production switch remains NOT VERIFIED; no automatic ON.
+
+
+## 18. Owner-first host readiness and MASTER training laboratory
+
+- Copy3 open intake: [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](../COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md). Any contributor may submit a public PR; that does not grant PL or private-repository access.
+- MASTER training lane: [PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001](../HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md). It adds a reference/training role while preserving MASTER's mirror role.
+- Palang Yaar acts both as technical supervisor/first-pass auditor and as a self-host simulator. The simulated identity is explicitly DECLARED_NOT_AUTHENTICATED and independent_host=false; it is not counted as the first real external host.
+- The intended stage order is Copy3 → MASTER → RAHM/Copy2 PL → MAIN owner decision. No stage is automatically accepted because an earlier stage passed.
+- New host Message 1 is identity/capability declaration only; Message 2 is issued only after owner review and pins Copy3 fork scope, source SHA, allowed paths and recovery.
+- MASTER tests positive/negative host entry, scope denial, exact-head Palang triage, bad-proposal preservation, owner-only decision and cold-start receipt recovery.
+- Host readiness remains OPEN until a genuine second provider/account/session submits from its own fork, negative access probes pass, exit/revocation is evidenced and a different process/host recovers independently.
+- Q11 Iceberg review applies to both the human and AI/host side. All external research remains evidence-tiered and owner-reviewed.
+- OFF/ERROR_OFF blocks live GPR transfer only; training, local tests, scenario exploration and audit remain possible. Live GPR/Publisher Effect remains NOT VERIFIED.
