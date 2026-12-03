@@ -46,7 +46,7 @@ jobs:
         run: |
           set -euo pipefail
           grep -q "independent_host=false" docs/architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md
-          grep -q "only after the owner's review" docs/architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md
+          grep -q "only after the owner has reviewed Message 1" docs/architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md
           echo "LIVE_GPR=NOT_VERIFIED"
           echo "REAL_SECOND_HOST=NOT_PROVEN"
           echo "MAIN_PROMOTION=OWNER_ONLY"
