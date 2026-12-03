@@ -91,16 +91,14 @@ Canonical child model: [POINT-STAR outage/reconnect + external-agent boundary](.
 - Owner clarification of the network-outage split state and PL/agent boundary is preserved as [EVT-0327](../../architecture/BEHAVIOR-TRACE/EVT-0327-OWNER-POINT-STAR-OUTAGE-AGENT-CLARIFICATION-2026-12-02.md) and [TIME-BINDING-EVT-0327](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0327-POINT-STAR-OUTAGE-2026-12-02.md); both remain children of POINT-STAR under the same root and NEXT-051.
 
 
-
 ## Interactive feasibility / ON-OFF scenario contract — child 0.0
 
-- Proposal: [INTERACTIVE-FEASIBILITY-ONOFF-SCENARIO-CONTRACT-001](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/pull/233).
+- Proposal: [INTERACTIVE-FEASIBILITY-ONOFF-SCENARIO-CONTRACT-001](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/pull/233) — DRAFT / OPEN / UNMERGED; the specification remains a proposal until accepted and independently read back.
 - Applies to all projects and the four existing repository roles under POINT-0/GOLDEN → CURRENT-145 → this sole NEXT-051 queue.
 - Defines four evidence-based feasibility classes (DOABLE; CLOSED-BUT-LIVING; NOT-DOABLE-YET/UNDER TEST; IMPOSSIBLE UNDER DECLARED CONSTRAINTS), separate from the shared ON/OFF/ERROR_OFF route state.
 - Defines PR as a reversible proposal; PR→PL, ON restoration, and higher-stage promotion remain exact-scope owner-only decisions by احمد نژادحسینی.
 - Includes normal, degraded, negative, adversarial and worst-case scenarios plus repository posture, collaborator/App/key inventory and cold-start gates.
 - Proposal only: no runtime switch activation, ruleset mutation, permission change, merge, or promotion is claimed.
-
 
 ## POINT-0/0.0 — Initial flourishing point for Future AI and AI in the Future
 
@@ -131,10 +129,10 @@ Canonical child model: [POINT-STAR outage/reconnect + external-agent boundary](.
 
 ## Authority principle — EVT-0329
 
-- Sanitized owner event: [EVT-0329](../../architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md).
+- Owner instruction: [EVT-0329](../../architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md).
 - Time binding: [TIME-BINDING-EVT-0329](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0329-DELEGATED-EXECUTION-2026-12-03.md).
-- Authority originates only from احمد نژادحسینی. Palang Yaar is responsible for technical understanding, analysis, design, bounded execution, testing, follow-up, and returning evidence.
-- The owner delegates technical discretion for repository inspection, safe sequencing, bounded working-branch changes, tests/CI, exact-SHA read-back, recovery checks, and living-register updates. Ordinary in-scope technical steps do not require repeated confirmation.
-- This is not a transfer of ownership, final authority, GitHub review identity, or provider permission. No owner impersonation, self-approval, protection bypass, permission changes, host admission, protected-branch writes to evade review, automatic promotion or production ON.
-- When a genuine owner decision is required, return exact PR/head SHA, scope/files, tests/CI, independent read-back, risks, reversibility and a pending `APPROVE / HOLD / REJECT` field. Never fill the decision as the owner.
-- The four repository roles, POINT-0/GOLDEN, NEXT-051 and the one shared GPR Connection ID remain unchanged.
+- Governing principle: **Authority originates from احمد نژادحسینی; Palang Yaar is responsible for technical understanding, analysis, design, testing, follow-up, and returning results.**
+- The owner delegates technical discretion to Palang Yaar for repository inspection, sequencing, bounded implementation on authorized branches, tests, exact-SHA read-back, recovery checks, and living-register updates. Ordinary technical steps within the delegated scope do not require repeated confirmation.
+- This is not a transfer of ownership, identity, final authority, or GitHub review identity. Palang Yaar cannot impersonate the owner, self-approve, bypass repository protections, alter permissions, admit hosts, or independently promote candidate output.
+- Owner decision remains a distinct gate wherever the repository or architecture requires approval. Decision-ready returns must show exact PR/head SHA, scope, changed files, tests/CI, read-back, risk, reversibility, and an unfilled APPROVE / HOLD / REJECT field until the owner actually decides.
+- The four repository roles and one shared GPR Connection ID remain unchanged. No second root, queue, bridge, host, or authority source is created.
