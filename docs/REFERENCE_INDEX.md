@@ -38,3 +38,13 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - One Connection ID, two directional acceptance gates, one shared switch. OFF/ERROR_OFF blocks both directions; no independent directional ON and no automatic restart.
 - Current Copy2 prototype exact-head run 47036154683: 47/47 plus clean-workspace 47/47 PASS; Fake API only. Live two-way transfer and production switch enforcement remain NOT VERIFIED.
 - Child execution sequence remains within the sole NEXT-051 queue: 0.0.1–0.0.8; no new queue or root.
+
+
+## Host readiness — Copy3 open intake and MASTER training lane
+
+- [Copy3 open proposal intake and Palang-first triage](architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md)
+- [MASTER training, self-host simulation and independent first-host admission gate](architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md)
+- [Q11 Permanent Iceberg Protection Model](architecture/BEHAVIOR-OBSERVATORY/PALANG-HUMAN-ICEBERG-MODEL-001.md)
+- [AI and Human–AI Interaction Research Watchlist](architecture/RESEARCH-INTAKE/AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001.md)
+- Staged route: Copy3 proposal → MASTER training/validation → RAHM/Copy2 PL engineering → MAIN owner audit/decision.
+- Current self-host training is a simulation only; independent host, live GPR and production ON remain NOT VERIFIED.
