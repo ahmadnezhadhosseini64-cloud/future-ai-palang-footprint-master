@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "package_id": "RAHM-PR13-COPY3-PR7-TO-MASTER-SNAPSHOT-2026-12-04-001",
+  "parent": "POINT-0/GOLDEN → CURRENT-145 → NEXT-051",
+  "source": {
+    "repository": "ahmadnezhadhosseini64-cloud/palang-footprint",
+    "pull_request": 13,
+    "branch": "autonomy/pl-intake-durable-adapter-20261130",
+    "head_sha": "aa5a68065659f86dd398bf9577905d26cb88b662",
+    "workflow_run_id": 47216003564,
+    "workflow_status": "SUCCESS",
+    "test_count": 195,
+    "clean_workspace_test_count": 195,
+    "workflow_receipt": "https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/pull/3#issuecomment-7394059948",
+    "source_package_path": "04-COPY-LANES/COPY2-SAFE-TEST/05-AI-COGNITION/intake/proposals/COPY3-PR7-SNAPSHOT-20261202/",
+    "source_manifest_blob_sha": "04d2f924531fc34023073cf6d0f969583f394edb"
+  },
+  "upstream_copy3": {
+    "repository": "ahmadnezhadhosseini64-cloud/palang-footprint-lab",
+    "pull_request": 7,
+    "head_sha": "d4f5a48d4906927d20727b66a2aa6f8c3747f056"
+  },
+  "destination": {
+    "repository": "ahmadnezhadhosseini64-cloud/future-ai-palang-footprint-master",
+    "branch": "proposal/point-0-0-common-root-20261202",
+    "workspace": "MASTER sanitized mirror/training proposal"
+  },
+  "files": [
+    {
+      "source_path": "04-COPY-LANES/COPY2-SAFE-TEST/05-AI-COGNITION/intake/proposals/COPY3-PR7-SNAPSHOT-20261202/docs/0.0/anchors/PALANG-ROOT-COMMON-OWNER-PL-BIRTH-20261202-001.md",
+      "master_path": "docs/source-snapshots/RAHM-COPY3-PR7-PL-EXTRACTION-20261204/snapshot/docs/0.0/anchors/PALANG-ROOT-COMMON-OWNER-PL-BIRTH-20261202-001.md",
+      "rahm_git_blob_sha": "0de570e65583a89f8c98eddd30094856fdb30dba",
+      "master_git_blob_sha": "0de570e65583a89f8c98eddd30094856fdb30dba",
+      "matches": true
+    },
+    {
+      "source_path": "04-COPY-LANES/COPY2-SAFE-TEST/05-AI-COGNITION/intake/proposals/COPY3-PR7-SNAPSHOT-20261202/docs/architecture/BEHAVIOR-OBSERVATORY/PALANG-HUMAN-ICEBERG-MODEL-001.md",
+      "master_path": "docs/source-snapshots/RAHM-COPY3-PR7-PL-EXTRACTION-20261204/snapshot/docs/architecture/BEHAVIOR-OBSERVATORY/PALANG-HUMAN-ICEBERG-MODEL-001.md",
+      "rahm_git_blob_sha": "224a6da503b77875d09da00be869043c417b564d",
+      "master_git_blob_sha": "224a6da503b77875d09da00be869043c417b564d",
+      "matches": true
+    },
+    {
+      "source_path": "04-COPY-LANES/COPY2-SAFE-TEST/05-AI-COGNITION/intake/proposals/COPY3-PR7-SNAPSHOT-20261202/docs/architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md",
+      "master_path": "docs/source-snapshots/RAHM-COPY3-PR7-PL-EXTRACTION-20261204/snapshot/docs/architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md",
+      "rahm_git_blob_sha": "4c15269feb72a8ed03bb135abff4a71c27b12f73",
+      "master_git_blob_sha": "4c15269feb72a8ed03bb135abff4a71c27b12f73",
+      "matches": true
+    },
+    {
+      "source_path": "04-COPY-LANES/COPY2-SAFE-TEST/05-AI-COGNITION/intake/proposals/COPY3-PR7-SNAPSHOT-20261202/docs/architecture/RESEARCH-INTAKE/AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001.md",
+      "master_path": "docs/source-snapshots/RAHM-COPY3-PR7-PL-EXTRACTION-20261204/snapshot/docs/architecture/RESEARCH-INTAKE/AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001.md",
+      "rahm_git_blob_sha": "91d74a1e0c0d3607edc38e5ed2774d3d40c2e378",
+      "master_git_blob_sha": "91d74a1e0c0d3607edc38e5ed2774d3d40c2e378",
+      "matches": true
+    }
+  ],
+  "privacy_boundary": "only public Copy3 architecture files; no raw IN/OUT, private receipts, tokens or secrets",
+  "root_policy": "snapshot and mirror evidence only; sole POINT-0/GOLDEN and NEXT-051 remain unchanged; no second root or queue",
+  "integration_status": "MASTER proposal snapshot; no merge or promotion"
+}
