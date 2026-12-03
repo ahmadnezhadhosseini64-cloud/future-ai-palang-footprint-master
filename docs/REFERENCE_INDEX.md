@@ -17,3 +17,13 @@ Lineage: POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR.
 Connection ID: PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001.
 Default model mode: OFF. Live production state: NOT VERIFIED.
 No raw owner prompt, credentials, private RAHM payloads or host secrets are carried here.
+
+## EVT-0329 — owner authority and Palang Yaar technical delegation (2026-12-03)
+
+- [Sanitized EVT-0329](architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md)
+- [Time binding](architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0329-DELEGATED-EXECUTION-2026-12-03.md)
+- Parent remains POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → existing GPR; current child remains POINT-STAR / 0.0.
+- Authority remains with احمد نژادحسینی. Palang Yaar has bounded technical execution discretion; no owner identity, independent approval, protection bypass, host admission or automatic promotion.
+- One Connection ID, two directions (OUT/IN), one shared switch. Model default OFF; live production state NOT VERIFIED.
+- Four roles remain MAIN/mother; MASTER/reference; Copy2/RAHM/implementation; Copy3/Chaos Room/observation and candidate.
+- The complete raw owner input remains in private canonical MAIN, not in this public mirror.
