@@ -149,3 +149,12 @@ No old evidence was deleted and current quota has not been shown to be free. Lat
 Copy3 selected PR #6 exact head `8ebc1721047a1643b0aff54f2b1799395243d12a` passed [workflow 47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337079327): **23 tests / OK**. The added offline cases verify that upload quota failure, missing artifact ID, missing read-back, or mismatched audit head keep the artifact sub-gate OPEN; a fully matching exact-head artifact proof can pass only that sub-gate.
 
 This is simulation only. It does not release MAIN storage quota or establish a real MAIN artifact.
+
+
+## 14. Latest owner decision and artifact remediation proof
+
+Owner Decision Page 007 is mirrored in all four proposal lanes and records bounded ON-VALIDATION approval, seven decision checkpoints, and the explicit OFF/merge/production boundaries.
+
+Copy3 quota simulation [47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337079327) passed 23/23 on exact head `8ebc1721047a1643b0aff54f2b1799395243d12a`. MAIN audit workflow change `1811f68a8318bad5bf36894824067a631c9e548f` adds an exact-head SHA256 manifest, compression level 9 and 7-day retention. However, MAIN audit run [47337148678](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47337148678) still failed at artifact upload on exact SHA `54b958ff2e07892451c86fb2eb596bbbe5b0a969`; 19 files were prepared, artifact list empty. Artifact inventory reported 41,103 entries. No old evidence was deleted.
+
+Therefore the artifact simulation is PASS, the workflow remediation candidate is REGISTERED, and the real MAIN artifact gate remains OPEN / NOT PASS.
