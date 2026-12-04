@@ -131,3 +131,15 @@ MASTER carries the stable, sanitized contract and validation expectations. It do
 - Private PL workflow [47314417408](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47314417408) completed SUCCESS / DONE WITH EVIDENCE: 230 primary and 230 clean-workspace tests at its exact checked-out SHA; owner input/revision read-back succeeded. Live CL A/B/C transport and receiver ACK step was SKIPPED, not PASS; quota_count=0.
 - Private Copy2 current candidate HEAD `6df5c1d205cffa0cf7988cb4b20bf4282d66e9c4` passed [exact-head run 47315721802](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47315721802): 190/190 primary and 190/190 clean workspace on the same SHA; five compensation receipts checked through the live Actions API.
 - Candidate application remains `APPLIED_TO_COPY2_PROPOSAL`; original owner mission remains OPEN. Production OFF, merge/promotion OFF, owner-device delivery/ACK and independent HOST-002 recovery OPEN.
+
+
+## 10. Repo4 → owner → MAIN approval route — 2026-12-04
+
+- This is a child route under the same `POINT-0/GOLDEN` and 0.0 connection. No second root, queue, task family, ledger, or Connection ID is introduced.
+- Copy3 / Repo4 PR #7 carries the public simulator, regression suite, and route contract: [Copy3 PR #7](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/pull/7).
+- Route: `COPY3 → Palang-first review → private RAHM/Copy2 → sanitized MASTER mirror → MAIN owner-review package`.
+- Correction semantics: append a revision to the same parent task; require a parent receipt; preserve append-only history; never create a sibling task or queue.
+- Privacy: raw owner input and private ledger receipts remain in RAHM. Public lanes carry only sanitized architecture and evidence pointers.
+- MAIN owner package: [OWNER-PACKAGE-20261204-004](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/blob/pl/point-0-0-delivery-integrity-crosslink-20261203/docs/0.0/OWNER-PACKAGE-20261204-004.md), submitted in [MAIN PR #234](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/pull/234).
+- The simulator stops at `OWNER_APPROVAL_PENDING`. Green simulation or prior private-ledger proof is not approval of this new package; it does not merge, promote, or activate production.
+- Current gates still OPEN / NOT VERIFIED: automatic Copy3 webhook, native ChatGPT message capture, live cross-repo transfer, owner-device ACK, live GPR/CL, independent HOST-002 recovery, MAIN artifact read-back, and all later merge/promotion gates.
