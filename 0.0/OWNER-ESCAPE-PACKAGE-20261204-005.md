@@ -129,3 +129,16 @@ No always-on background monitoring is claimed. Each observation must cite an act
 - The 24-test and 31-test groups in this audit completed successfully. This does not substitute for the missing inspectable artifact.
 
 Therefore MAIN Living Architecture Audit remains **NOT PASS** on the current exact candidate. Wait for storage recalculation, rerun against the then-current head, and independently download/read back the artifact. No gate closure, merge, or production activation follows from this result.
+
+
+## 11. Owner approval — sanitized decision page 007
+
+The owner approved bounded continuation and validation on 2026-12-04 16:08 Asia/Tehran (minute-precision chat-context capture). The seven-point owner decision page is [OWNER-DECISION-PAGE-20261204-007](OWNER-DECISION-PAGE-20261204-007.md), mirrored in this sanitized MASTER lane and indexed.
+
+Current mode is `ON-VALIDATION` only. This approval covers read-only inspection, isolated simulation, proposal-branch edits, exact-head CI and evidence packaging. It does not authorize live GPR transfer, receiver ACK, live Copy2 correction-002 application, merge/promotion, host admission or production ON. All remain OPEN/OFF.
+
+## 12. MAIN artifact quota — remediation candidate and current truth
+
+MAIN artifact inventory API reported `total_count = 41,103` entries; the sampled first page contains many 90-day, multi-megabyte audit artifacts. The MAIN audit workflow proposal now writes exact-head metadata and a SHA256SUMS manifest, compresses at level 9 and reduces future retention from 90 to 7 days. Workflow change commit: `1811f68a8318bad5bf36894824067a631c9e548f`.
+
+No old evidence was deleted and current quota has not been shown to be free. Latest completed MAIN audit run [47333014144](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47333014144) on SHA `00f1cc4d41abd18d414afca99560d81050217ac4` failed at artifact upload; no artifact was available for read-back. The new workflow change requires its own exact-head audit run and real artifact read-back before MAIN can PASS.
