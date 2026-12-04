@@ -21,3 +21,7 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - [Owner escape package 005 — sanitized status and open-gate hand-off](0.0/OWNER-ESCAPE-PACKAGE-20261204-005.md)
 
 - [Palang-Yaar ↔ Palang initial operational birth point (2026-12-04)](0.0/anchors/PALANG-YAAR-PALANG-INITIAL-OPERATIONAL-BIRTH-20261204-001.md) — sanitized role/continuity contract; child of POINT-0/GOLDEN, no new root or connection.
+
+
+## Owner decision page 007 — sanitized continuity mirror
+- [OWNER-DECISION-PAGE-20261204-007](0.0/OWNER-DECISION-PAGE-20261204-007.md) — sanitized owner ON/OFF boundary and seven proof checkpoints; no private RAHM payloads or alternate authority.
