@@ -158,3 +158,17 @@ Owner Decision Page 007 is mirrored in all four proposal lanes and records bound
 Copy3 quota simulation [47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337079327) passed 23/23 on exact head `8ebc1721047a1643b0aff54f2b1799395243d12a`. MAIN audit workflow change `1811f68a8318bad5bf36894824067a631c9e548f` adds an exact-head SHA256 manifest, compression level 9 and 7-day retention. However, MAIN audit run [47337148678](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47337148678) still failed at artifact upload on exact SHA `54b958ff2e07892451c86fb2eb596bbbe5b0a969`; 19 files were prepared, artifact list empty. Artifact inventory reported 41,103 entries. No old evidence was deleted.
 
 Therefore the artifact simulation is PASS, the workflow remediation candidate is REGISTERED, and the real MAIN artifact gate remains OPEN / NOT PASS.
+
+
+## 12. Owner decision page 007 and current evidence snapshot
+
+The canonical owner decision page is mirrored with the same content blob SHA `fd201e2429736c1a4beceffee422d7f24b806858` across MAIN, MASTER, private RAHM and Copy3:
+[OWNER-DECISION-PAGE-20261204-007](OWNER-DECISION-PAGE-20261204-007.md).
+
+Current owner mode is `ON-VALIDATION`: the five bounded continuity/observation/excavation/read-only/simulation switches are ON. Live Copy2 correction-002 application, GPR OUT/IN and receiver ACK are OFF/OPEN; merge, promotion, host admission and production are OFF.
+
+Latest MAIN head `10cd89b19af4f30bafddb96b44d17f68c9af5d75`: POINT-0 and Security/Promotion passed (runs 47336896467 and 47336896582); Living Architecture Audit [47336896588](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47336896588) failed at artifact upload after the checksum-manifest step. Nineteen evidence files were prepared; GitHub reported storage quota exhausted and no artifact was published. MAIN audit remains NOT PASS.
+
+The MAIN workflow now records metadata and SHA256SUMS, requires files, uses compression level 9 and 7-day retention. Repository artifact inventory reported 41,103 records on the first-page query. The current connector has no artifact-delete action; no historical artifacts were removed. The quota remains an external storage-cleanup dependency.
+
+Copy3 [run 47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337079327) passed 23/23 simulation tests on `8ebc1721047a1643b0aff54f2b1799395243d12a`; this does not prove live transfer or project closure. Keep raw RAHM payloads private and preserve every unproven gate as OPEN.
