@@ -191,3 +191,14 @@ The 7-day retention/compression/checksum workflow change is on the proposal bran
 - **MAIN audit remains NOT PASS.** This is the latest exact-head result at this capture.
 
 The 7-day retention/checksum/compression change is present on the MAIN proposal branch but cannot retroactively release old artifact storage. The inventory query returned 41,103 artifact entries. No historical artifacts were deleted. A deletion/cleanup plan requires a separate explicit owner decision; otherwise wait for GitHub's quota recalculation/expiry and retry on the then-current head.
+
+
+## 13. Latest owner page and evidence follow-up
+
+Owner decision page 007 is mirrored with identical content blob `6f45c826fab40f0826de15ae88eeeee0acfa9411` in MAIN, MASTER, private RAHM and Copy3.
+
+Latest MAIN exact candidate `9265874af9db3aee4916f2b7b36e5cc72eb38096`: POINT-0 run 47337666880 and Security/Promotion run 47337666736 passed; Living Architecture Audit [47337666734](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47337666734) failed at upload after the checksum manifest succeeded. Nineteen files were prepared; quota exhaustion prevented publication; artifact list empty. MAIN remains NOT PASS.
+
+Copy3 [run 47337620678](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337620678) passed 23/23 on exact head `7444bc62e76d2bb38aac570a8859a969caa531c7`, including the seven-switch owner decision and artifact fail-closed simulation. This is not live transfer or project closure.
+
+The MAIN workflow now uses metadata, SHA256SUMS, strict missing-file handling, compression level 9 and 7-day retention. Artifact inventory returned 41,103 records. No historical artifacts were deleted; the current connector exposes no delete action. Keep MAIN audit, live correction-002 application, GPR/ACK, OUT-07, HOST-002, default-branch reconciliation and owner acceptance OPEN. Production and merge/promotion remain OFF.
