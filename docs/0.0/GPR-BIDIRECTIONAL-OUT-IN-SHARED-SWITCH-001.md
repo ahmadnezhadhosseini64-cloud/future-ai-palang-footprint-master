@@ -98,3 +98,10 @@ Until 0.0.1–0.0.7 are independently proven, the live switch remains OFF. Compl
 - Ownership, final approval, merge/promotion and any expansion of endpoint/credential scope: remain with احمد نژادحسینی.
 - Decision: `PENDING` until the owner records `APPROVE`, `HOLD` or `REJECT` against the exact candidate SHA.
 - No second owner, root, queue, bridge, Connection ID or host is created.
+
+
+## Owner delivery invariant — one owner, two paths, one connection (2026-12-04)
+
+Canonical child anchor: [0.0 owner delivery principle](../0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md). Sanitized Behavior Observatory mirror: [owner delivery principle](../architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md).
+
+**ONE OWNER · TWO PATHS · ONE CONNECTION.** One owner decision surface; OUT and IN remain separate secure authorization and evidence paths; both share the existing Connection ID and one ON/OFF/ERROR_OFF state. A single compound owner authorization is valid only after the protected owner-side mechanism cryptographically binds both manifests and the exact merge target. Until then, current direction-specific fresh authorizations remain mandatory. Merge follows validation and independent read-back. This is a sanitized MASTER proposal mirror, not runtime activation or merge authority.
