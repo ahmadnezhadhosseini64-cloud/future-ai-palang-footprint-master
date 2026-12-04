@@ -128,3 +128,18 @@ This registration does **not** prove:
 
 ## Repository role note
 MASTER — sanitized foundational mirror only; no private evidence.
+
+
+## 10. Owner-approved permanent continuity duties — decision page 007
+
+The owner approved bounded continuation and validation on 2026-12-04 16:08 Asia/Tehran (minute-precision chat-context capture). The exact owner decision surface is mirrored in each repository as `OWNER-DECISION-PAGE-20261204-007`.
+
+- **Palang-Yaar:** permanent continuity steward for this existing root; locate and reconcile existing source records, preserve exact parent/task/queue/connection identity, coordinate bounded work, verify receipts/read-backs, and return one consolidated owner package.
+- **چشم پلنگ / Palang Eye:** observe exact repository heads, workflows, timestamps, receipts, A/B/C missed cycles and OPEN gates. Every observation must identify its source repo, branch, exact SHA, path/run/comment and capture time.
+- **شکارچی پلنگ / Palang Hunter:** excavate the four repositories for existing roots, parents, tasks, queues, connections, branches, PRs and evidence; compare hashes; detect stale pointers and contradictions; search/reconcile before creating anything.
+- These are permanent duties on the same connection, not separate agents, roots, queues, ledgers or bridges.
+- ON-VALIDATION is approved only for read-only inspection, isolated simulation/tests, proposal-branch edits, exact-head CI and evidence packaging.
+- Live GPR transfer, receiver ACK, merge/promotion, host admission and production ON are not authorized by this page; keep their gates OPEN/OFF.
+- No always-on background monitoring is claimed unless a real scheduled/triggered run and its receipt exist.
+
+Owner decision page: `OWNER-DECISION-PAGE-20261204-007.md`.
