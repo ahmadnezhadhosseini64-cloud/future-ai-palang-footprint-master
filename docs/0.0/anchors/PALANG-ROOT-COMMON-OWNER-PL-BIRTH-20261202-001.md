@@ -192,3 +192,8 @@ Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a
 - MAIN changes only after the owner's exact-head review and explicit decision. No automatic PR→PL, merge, or promotion is implied.
 
 - Sanitized Behavior Observatory / host-training contract: [GOAL-INTERACTION-DELIVERY-CONTINUITY-001](../architecture/BEHAVIOR-OBSERVATORY/GOAL-INTERACTION-DELIVERY-CONTINUITY-001.md). Raw IN/OUT remains private RAHM-only.
+
+
+## Owner delivery principle — pinned to existing POINT-0/GOLDEN
+
+The governing owner handover principle is **ONE OWNER · TWO PATHS · ONE CONNECTION**. The child anchor is [0.0 owner delivery principle](PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md); its sanitized behavior record is [Behavior Observatory owner delivery principle](../../architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md). Both are carried by this existing MASTER proposal lane and remain subordinate to POINT-0/GOLDEN and NEXT-051. OUT/IN remain separately authorized and receipted paths on the same Connection ID; merge follows validation and owner authorization. No production ON, live transfer, or merge is claimed.
