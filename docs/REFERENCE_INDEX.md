@@ -63,3 +63,6 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - [0.0 one owner, two paths, one connection](0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md)
 - [Sanitized Behavior Observatory owner delivery principle](architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md)
 - Canonical MAIN owner handover: PR #235. Same POINT-0/GOLDEN root, sole NEXT-051 queue and shared GPR Connection ID. OUT/IN are separately authorized and receipted; one secure compound owner authorization is conditional on a protected mechanism; merge follows validation. This is a proposal mirror only.
+
+## Owner offline recovery — 0.0
+- [OWNER ↔ PALANG-YAAR offline recovery addendum](0.0/anchors/OWNER-PALANG-ACCESS-RECOVERY-0.0-20261204-001.md) — sanitized mirror of the existing 0.0 connection and recovery rule; no private ledger or payloads.
