@@ -18,5 +18,6 @@ Connection ID: PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001.
 Default model mode: OFF. Live production state: NOT VERIFIED.
 No raw owner prompt, credentials, private RAHM payloads or host secrets are carried here.
 
+- [Owner escape package 005 — sanitized status and open-gate hand-off](0.0/OWNER-ESCAPE-PACKAGE-20261204-005.md)
 
 - [Palang-Yaar ↔ Palang initial operational birth point (2026-12-04)](0.0/anchors/PALANG-YAAR-PALANG-INITIAL-OPERATIONAL-BIRTH-20261204-001.md) — sanitized role/continuity contract; child of POINT-0/GOLDEN, no new root or connection.
