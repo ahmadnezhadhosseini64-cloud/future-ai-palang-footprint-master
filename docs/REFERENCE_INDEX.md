@@ -56,3 +56,10 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - [AI and Human–AI Interaction Research Watchlist](architecture/RESEARCH-INTAKE/AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001.md)
 - Staged route: Copy3 proposal → MASTER training/validation → RAHM/Copy2 PL engineering → MAIN owner audit/decision.
 - Current self-host training is a simulation only; independent host, live GPR and production ON remain NOT VERIFIED.
+
+
+## Owner delivery principle — 0.0 / Behavior Observatory
+
+- [0.0 one owner, two paths, one connection](0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md)
+- [Sanitized Behavior Observatory owner delivery principle](architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md)
+- Canonical MAIN owner handover: PR #235. Same POINT-0/GOLDEN root, sole NEXT-051 queue and shared GPR Connection ID. OUT/IN are separately authorized and receipted; one secure compound owner authorization is conditional on a protected mechanism; merge follows validation. This is a proposal mirror only.
