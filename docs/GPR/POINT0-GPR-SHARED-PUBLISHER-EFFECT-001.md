@@ -31,3 +31,12 @@ Canonical MAIN receipt: [POINT-STAR ERROR latch/path hardening exact-head CI](..
 - Exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`; GitHub Actions run `46842337112`, job `143325861497`; 63/63 tests PASS and PR identity guard PASS.
 - Hardening preserves `ERROR_OFF` across reconnect and rejects POSIX, Windows drive/UNC/backslash, and percent-encoded traversal paths.
 - This remains fixture/policy evidence only. No live Publisher Effect or persistent production switch is claimed.
+
+
+## Iceberg bidirectional four-repository route — PALANG-0.0-ICEBERG-BIDIRECTIONAL-REPO-4-TO-1-20261204-001
+
+The existing Publisher Effect now has an owner-requested route map: **4 / Copy3 → 3 / private RAHM-Copy2 → 2 / MASTER → 1 / MAIN** for owner idea birth and mother delivery. The evidence/learning return path is **1 → 2 → 3 → 4**. Both directions use the same existing Connection ID and the same ON/OFF/ERROR_OFF state; no extra bridge or queue is created.
+
+Copy3 receives only a sanitized idea-surface projection and source digest. Exact raw owner IN/OUT and private receipts stay in RAHM. The Q11 iceberg rule requires Palang Yaar to inspect the visible surface and the deep evidence (context, dependencies, refs/SHAs, tests, permissions, failures, uncertainty and recovery) together; unobservable internals remain UNKNOWN. Returning evidence never reverses owner authority.
+
+Reference child point: [PALANG-0.0-ICEBERG-BIDIRECTIONAL-REPO-4-TO-1-20261204-001](../0.0/anchors/PALANG-0.0-ICEBERG-BIDIRECTIONAL-REPO-4-TO-1-20261204-001.md). Parent and connection remain POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR and the existing shared Connection ID. This is a sanitized candidate/reference mirror only: no live Publisher Effect, production ON, ACK, merge or owner acceptance is asserted.
