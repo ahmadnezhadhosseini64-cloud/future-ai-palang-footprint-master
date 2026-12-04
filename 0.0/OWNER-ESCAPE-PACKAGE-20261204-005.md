@@ -214,3 +214,12 @@ The MAIN workflow now uses metadata, SHA256SUMS, strict missing-file handling, c
 - The same NEXT-051 issue now contains the terminal read-back comment and remains the sole living register.
 
 The latest Copy3 test run [47337620678](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337620678) passed 23/23 on the immediately prior tested head; the current Copy3 branch head is a documentation-only receipt update. No live GPR, receiver ACK, live Copy2 application, merge, or production ON is inferred.
+
+
+## 11. Owner 007 merge instruction — sanitized execution receipt
+
+OWNER-DECISION-PAGE-20261204-007 Addendum 14 authorizes **PR-based merge only**, in the order Copy3 #6 → private RAHM #37 → MASTER #11 → MAIN #234, and only after each repo's independent review/check requirements pass. It does not authorize direct branch writes, bypass, promotion, host admission, production ON or live GPR/ACK.
+
+RAHM PR #37 was successfully merged at exact commit `eef6d1166c5638dfad4ccd8cdcbf41f51769dd78` (2026-12-04T13:44:34Z / 17:14:34 Asia/Tehran), head `98b2c7fcf8b0f937adb8f986b586bba2dc5f95a5`. **This occurred before Copy3 PR #6 and therefore violated the route order in Addendum 14.** The deviation is durably recorded on MAIN Issue #218 and the relevant PR threads as `OWNER-MERGE-ORDER-DEVIATION-20261204-001`; no automatic revert is performed.
+
+Copy3 #6 remains blocked by its active one-approval + Code Owner review rules (no reviews, bypass never). MASTER #11 remains draft/open; MAIN #234 remains draft/open and its full audit is NOT PASS because artifact upload failed under quota exhaustion. Further merges are held until the owner resolves the route-order deviation. Production, promotion, host admission, live GPR and receiver ACK remain OFF.
