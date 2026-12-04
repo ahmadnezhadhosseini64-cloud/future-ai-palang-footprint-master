@@ -104,3 +104,16 @@ This is the minimum known-open set, not a claim that no other obligations exist.
 - This run is bound to SHA `f0891145f15d4c8f3fc70c60226d02d1737f7643`. Any later candidate head requires its own run and artifact read-back.
 
 This addendum updates the earlier package capture; it does not close the audit gate or imply owner approval.
+
+
+## 9. چشم پلنگ / شکارچی پلنگ — reusable sanitized operating duties
+
+These are duties on the existing root and connection, not separate agents, roots, queues or ledgers.
+
+- **چشم پلنگ:** observe exact repository heads, workflow results, time bindings, receipts, missed cycles and OPEN gates across MAIN, MASTER, RAHM and Copy3. Append source-bound observations to the existing NEXT-051 register; do not infer execution or closure.
+- **شکارچی پلنگ:** excavate all four repositories to find the existing root, parent, task, queue, connection, branch, PR, path and evidence; compare exact refs/hashes; identify stale pointers, contradictions and false-positive diagnostics. Search and reconcile before creating anything; never create a duplicate identifier to compensate for retrieval failure.
+- **Palang-Yaar:** coordinate observation and retrieval, supervise bounded repair, and return one consolidated owner package.
+
+Latest MAIN owner package 006: https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/blob/pl/point-0-0-delivery-integrity-crosslink-20261203/docs/0.0/OWNER-PACKAGE-20261204-006.md
+
+No always-on background monitoring is claimed. Each observation must cite an actual repository/workflow read and its exact capture/source identity.
