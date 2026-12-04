@@ -70,3 +70,10 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 
 ## Owner-to-project message execution — 0.0
 - [Dual simulation and shared-root connection](0.0/anchors/OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001.md) — sanitized owner-input/correction loop, three-slot scheduler model, append-only revisions and owner-return package. This is a reference/training mirror, not a private execution lane.
+
+
+## 0.0 — PIN / FOLLOW / OPEN-GATE simulation (2026-12-04)
+
+- [PIN / FOLLOW / OPEN-GATE simulation anchor](0.0/anchors/PALANG-PIN-FOLLOW-OPEN-GATES-SIMULATION-20261204-001.md)
+- This is a sanitized proposal-branch mirror of the exact Copy3 PR #6 simulation anchor. It creates no root, queue, ledger, bridge or connection. The only active living task register remains MAIN Issue #218 / NEXT-051.
+- All known unresolved gates remain OPEN; see anchor for blockers and next evidence. No default-branch integration, live GPR PASS, delivery ACK, independent HOST-002 recovery, or production activation is implied.
