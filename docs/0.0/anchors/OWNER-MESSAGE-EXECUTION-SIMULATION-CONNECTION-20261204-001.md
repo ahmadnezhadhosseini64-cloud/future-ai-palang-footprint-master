@@ -83,3 +83,13 @@ MASTER carries the stable, sanitized contract and validation expectations. It do
 - Main test step: 163 tests PASS. Clean-workspace repeat: 163 tests PASS. Live GitHub Actions API step independently verified five existing compensation receipts.
 - The first attempt [run 47312921326](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47312921326) failed on two simulator tests because the NEW relation was passed into an API that encodes NEW as an absent relation. That failure remains historical evidence; normalization was fixed in commit `f2846c610840f2cdea03c2f445e856df935d6eb9` and the later exact-head run passed.
 - This is proof of the Copy2 candidate test suite only. It is not proof of a live ChatGPT owner-message capture channel, real project task application from these simulation fixtures, owner-device delivery/ACK, production activation or independent-host recovery.
+
+
+## Owner correction adapter — current implementation checkpoint (2026-12-04)
+
+- Private RAHM Copy2 PR #13 current exact candidate HEAD: `b7a21b0320a05f49c58d3c9ceccfc33585e05ca0`.
+- Exact-head task-engine validation [run 47314478491](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47314478491) SUCCESS: 190/190 primary tests and 190/190 clean-workspace tests; exact SHA matched both runs; five compensation receipts independently checked through the live Actions API.
+- The private PL adapter now persists `CORRECTION`/`SUPERSEDES` as `PALANG-PL-TASK-REVISION-V1` records. A revision requires both the earlier IN event and its existing `INTAKE-<related_intake_id>` task to read back; it binds the target task snapshot SHA-256, preserves the original task, and returns a separate revision reference.
+- Current owner correction input was committed to the existing private inbox at commit `6a1ecc37c05cf63969153d460471dea779521ba7`, intake ID `OWNER-DIRECTION-CORRECTION-20261204-001`, relation `CORRECTION`, related input `OWNER-MISSION-20261204-001`, parent receipt `PR3-COMMENT-7404076981`. Its target task `INTAKE-OWNER-MISSION-20261204-001` was independently confirmed in the existing private ledger before submission.
+- At this checkpoint, the PL persistence workflow for this inbox is queued behind an earlier workflow run. Therefore durable event/revision comment IDs and exact ledger read-back are still PENDING; do not mark the correction as persisted or project-applied until the workflow produces those receipts.
+- This implementation is still candidate code. It proves revision persistence logic in tests; it does not yet prove the project worker has applied the new revision to source work or delivered a fresh package to the owner's device.
