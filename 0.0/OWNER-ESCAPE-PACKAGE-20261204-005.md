@@ -1,0 +1,95 @@
+# OWNER ESCAPE PACKAGE 005 — Sanitized 0.0 continuity hand-off
+
+- **Package ID:** `OWNER-ESCAPE-PACKAGE-20261204-005`
+- **Parent:** `POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR`
+- **Connection:** `PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001` (unchanged)
+- **Captured independently:** 2026-12-04 15:44:29 Asia/Tehran = 2026-12-04 12:14:29 UTC.
+- **Capture meaning:** repository-review processing time only; not owner-device delivery time or ACK.
+- **Status:** `SANITIZED_REFERENCE / OWNER_REVIEW_PENDING / OPEN_GATES_PRESERVED`.
+
+## 1. Governing law
+
+> Registration success is not execution success. Execution success is not owner approval.
+
+A file, pointer, issue comment, branch, PR, workflow pass, simulation, SENT status, or successful read-back proves only its own layer. None substitutes for live execution, independent receiver read-back, or the owner's explicit decision.
+
+- `MERGE / PROMOTION = OFF`.
+- `PRODUCTION GPR = OFF`.
+- Validation may continue only inside existing bounded proposal/test lanes.
+- The owner alone decides acceptance, protected-branch merge, promotion, host admission, production activation, and gate closure.
+- Never create a second root, queue, ledger, bridge, or Connection ID to compensate for a retrieval or delivery failure.
+
+## 2. Four-repository role contract
+
+| Repository | Role | Boundary |
+|---|---|---|
+| MAIN / Copy1 — `future-ai-palang-footprint` | Canonical mother, owner decision surface, root/index and sanitized evidence | No host self-approval, protected-branch write, merge or promotion |
+| MASTER — `future-ai-palang-footprint-master` | Sanitized escape/reference mirror of stable architecture and recovery rules | No private RAHM payloads, secrets, or alternate authority/root |
+| Copy2 / RAHM — `palang-footprint` | Private execution, implementation, raw receipts, validation and recovery | No direct MAIN/MASTER promotion; raw owner payload stays private |
+| Copy3 / Chaos Room — `palang-footprint-lab` | Public sanitized observation, hypotheses, adversarial simulation and proposals | No private RAHM data, execution authority, or production endpoint |
+
+**Palang-Yaar** is the continuity steward and technical lead: locate the existing source, reconcile evidence, supervise bounded work, and return one owner package. **Palang** is the governed intake-to-evidence execution architecture. Hosts/workers are replaceable scoped executors, never the owner or continuity authority.
+
+## 3. Correction 002 — exact status boundary
+
+The owner correction `OWNER-DIRECTION-CORRECTION-20261204-002` is durably persisted as an append-only revision of the existing mission/task in private RAHM, with a successful exact-source worker receipt:
+
+- Worker source SHA: `802790dcea54e0799194f062be4ac46382129652`.
+- Worker workflow: [RAHM persistence run 47321967924](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47321967924).
+- Exact tests: 230/230; clean-workspace repeat: 230/230.
+- Task-revision read-back: verified.
+- Live CL A/B/C transport and durable receiver ACK step: **SKIPPED**.
+
+Therefore:
+- Private persistence/read-back: **PASS**.
+- Project application to live worker/transport behavior: **OPEN / NOT PROVEN**.
+- Simulation application in Copy3: a dedicated exact correction-002 test has been added to the existing selected Copy3 candidate; its exact-head workflow result is pending at this package capture.
+- No live GPR transfer, receiver ACK, owner-device delivery, or host admission is inferred.
+
+Raw owner direction and private receipt payloads remain in RAHM. This MASTER copy carries only sanitized identifiers, statuses, and public-safe references.
+
+## 4. MAIN audit — NOT PASS
+
+Latest exact-head MAIN candidate at capture:
+- PR [#234](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/pull/234), head `d328035fd1caf0cb8fa0df884490ffe1b614b1a1`.
+- POINT-0 read-only audit run [47327235496](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47327235496): SUCCESS.
+- Security/Promotion run [47327235591](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47327235591): SUCCESS.
+- Living Architecture Audit run [47327237064](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47327237064): FAILURE at step 21, `Upload inspectable audit evidence`.
+
+The exact log states: `Artifact storage quota has been hit. Unable to upload any new artifacts. Usage is recalculated every 6-12 hours.` The audit produced 17 files for upload; the run's artifact list is empty. Earlier steps 1–20 succeeded, including structural, graph, timestamp, transfer-receipt and host-adapter checks. The workflow is still **NOT PASS** until the artifact is published and independently read back. Do not mask this with a documentation-only success.
+
+## 5. Known open gates — carry forward, do not erase
+
+| Gate | State | Next proof required |
+|---|---|---|
+| Native owner-message capture | OPEN | Authenticated native capture, parent receipt, independent read-back |
+| Live GPR/CL OUT and IN | OPEN | Authorized live transfer and independent receiver receipt |
+| OUT-07 delivery | OPEN — `SENT / DELIVERY_UNKNOWN` | Exact receiver ACK or retain UNKNOWN |
+| HOST-002 cold-start recovery | OPEN | Fresh independent-host recovery against exact SHAs |
+| MAIN Living Architecture Audit artifact | OPEN | Exact-head rerun, artifact publication, download/read-back |
+| Pointer/path/time diagnostics | OPEN | Source-by-source fixtures and corrected source evidence; no blanket dismissal |
+| Four-repository default-branch reconciliation | OPEN | Exact blob/ref comparison and additive reconciliation |
+| Copy3 selected PR #6 review | OPEN | Independent approving review of the current exact head |
+| Production GPR / shared ON | OPEN — production OFF | Owner authorization plus all runtime safety proofs |
+
+This is the minimum known-open set, not a claim that no other obligations exist. The sole living task register remains [MAIN Issue #218 / NEXT-051](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/issues/218).
+
+## 6. Next bounded route
+
+1. Complete the dedicated correction-002 simulation test on the existing Copy3 PR #6 branch; read back its exact head and workflow result.
+2. Keep the same correction/task identity in private RAHM; issue a separate application receipt only if a real worker behavior change is implemented and independently read back.
+3. Reconcile the sanitized result into this MASTER reference and the existing MAIN PR #234 / Issue #218 pointers.
+4. After GitHub's storage recalculation window, rerun the MAIN Living Architecture Audit on the exact current candidate head; inspect the artifact list and download/read it back.
+5. Resolve remaining diagnostics and live OUT/IN, ACK, independent HOST-002 and default-branch reconciliation only with their own evidence.
+6. Return one versioned owner package. Stop at `OWNER_DECISION_PENDING`.
+
+## 7. State vocabulary
+
+- `REGISTERED` means a record exists.
+- `EXECUTED` means the bounded operation actually ran.
+- `READ_BACK_VERIFIED` means the exact destination was independently read.
+- `LIVE_TRANSFER_VERIFIED` requires source/destination receipts and receiver proof.
+- `OWNER_ACCEPTED` requires the owner's explicit decision for the exact version/head.
+- `MERGED` and `PRODUCTION_ON` are separate owner-controlled transitions.
+
+**No gate is closed by this package. No merge, promotion, production activation, delivery ACK, or owner approval is claimed.**
