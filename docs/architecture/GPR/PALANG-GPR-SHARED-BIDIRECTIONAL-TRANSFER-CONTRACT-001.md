@@ -220,3 +220,10 @@ Copy2 implementation PR [#30](https://github.com/ahmadnezhadhosseini64-cloud/pal
 - The owner's delegation removes the need for repeated confirmation of ordinary technical steps within the stated scope; it does not authorize Palang Yaar to impersonate the owner or create an approving review on the owner's behalf.
 - Decision-ready PR returns use the same owner decision record: recommendation; target PR and exact head SHA; base SHA; scope/files; tests and CI; independent read-back; risks and rollback/recovery; owner decision `APPROVE / HOLD / REJECT`. The decision remains pending until authentically supplied by the owner where required.
 - The model default remains OFF. This addendum does not claim production Publisher Effect, persistent ON/OFF enforcement, or live cross-repository transfer.
+
+
+## Owner delivery invariant — one owner, two paths, one connection (2026-12-04)
+
+Canonical child anchor: [0.0 owner delivery principle](../0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md). Sanitized Behavior Observatory mirror: [owner delivery principle](../architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md).
+
+**ONE OWNER · TWO PATHS · ONE CONNECTION.** One owner decision surface; OUT and IN remain separate secure authorization and evidence paths; both share the existing Connection ID and one ON/OFF/ERROR_OFF state. A single compound owner authorization is valid only after the protected owner-side mechanism cryptographically binds both manifests and the exact merge target. Until then, current direction-specific fresh authorizations remain mandatory. Merge follows validation and independent read-back. This is a sanitized MASTER proposal mirror, not runtime activation or merge authority.
