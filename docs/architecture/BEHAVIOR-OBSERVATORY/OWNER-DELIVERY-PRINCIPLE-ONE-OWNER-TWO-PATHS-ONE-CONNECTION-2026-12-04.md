@@ -38,3 +38,8 @@ ON permits only independently authorized work on both paths; OFF stops both and 
 - No production ON and no merge are claimed by this mirror.
 
 This file is a sanitized reference mirror of the canonical MAIN principle. It does not import private RAHM payloads or grant MASTER write/merge authority.
+
+
+## 0.0 child anchor
+
+The matching MASTER 0.0 child anchor is [PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001](../../0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md). It is a sanitized proposal mirror of the canonical MAIN child under the same POINT-0/GOLDEN root and NEXT-051 queue.
