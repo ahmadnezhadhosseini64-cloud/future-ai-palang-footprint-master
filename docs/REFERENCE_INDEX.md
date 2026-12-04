@@ -25,3 +25,6 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 
 ## Owner decision page 007 — sanitized continuity mirror
 - [OWNER-DECISION-PAGE-20261204-007](0.0/OWNER-DECISION-PAGE-20261204-007.md) — sanitized owner ON/OFF boundary and seven proof checkpoints; no private RAHM payloads or alternate authority.
+
+
+- [Owner escape package 006 — sanitized Merge return and four-repository gate status](0.0/OWNER-ESCAPE-PACKAGE-20261204-006.md)
