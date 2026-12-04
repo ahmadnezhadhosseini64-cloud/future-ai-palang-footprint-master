@@ -73,3 +73,13 @@ MASTER carries the stable, sanitized contract and validation expectations. It do
 - `MERGE / PROMOTION = OFF` pending technical gates and the owner's separate final decision.
 - No protected-branch write, merge, production activation, host admission, fabricated ACK or promotion is implied by this record.
 - Any test, simulation, proposal or CI pass must be labelled at its actual evidence level. A passing simulation is not live end-to-end execution.
+
+
+## Exact-head simulation CI receipt — 2026-12-04
+
+- RAHM Copy2 PR #13 exact candidate HEAD: `d8473a92f5fe6740251996c4a8a2a9b4075f0e95`.
+- GitHub Actions workflow: [run 47313249918](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47313249918) — `SUCCESS`.
+- Exact source SHA = tested SHA = clean-workspace tested SHA: `d8473a92f5fe6740251996c4a8a2a9b4075f0e95`.
+- Main test step: 163 tests PASS. Clean-workspace repeat: 163 tests PASS. Live GitHub Actions API step independently verified five existing compensation receipts.
+- The first attempt [run 47312921326](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47312921326) failed on two simulator tests because the NEW relation was passed into an API that encodes NEW as an absent relation. That failure remains historical evidence; normalization was fixed in commit `f2846c610840f2cdea03c2f445e856df935d6eb9` and the later exact-head run passed.
+- This is proof of the Copy2 candidate test suite only. It is not proof of a live ChatGPT owner-message capture channel, real project task application from these simulation fixtures, owner-device delivery/ACK, production activation or independent-host recovery.
