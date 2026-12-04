@@ -66,3 +66,7 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 
 ## Owner offline recovery — 0.0
 - [OWNER ↔ PALANG-YAAR offline recovery addendum](0.0/anchors/OWNER-PALANG-ACCESS-RECOVERY-0.0-20261204-001.md) — sanitized mirror of the existing 0.0 connection and recovery rule; no private ledger or payloads.
+
+
+## Owner-to-project message execution — 0.0
+- [Dual simulation and shared-root connection](0.0/anchors/OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001.md) — sanitized owner-input/correction loop, three-slot scheduler model, append-only revisions and owner-return package. This is a reference/training mirror, not a private execution lane.
