@@ -197,3 +197,7 @@ Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a
 ## Owner delivery principle — pinned to existing POINT-0/GOLDEN
 
 The governing owner handover principle is **ONE OWNER · TWO PATHS · ONE CONNECTION**. The child anchor is [0.0 owner delivery principle](PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md); its sanitized behavior record is [Behavior Observatory owner delivery principle](../../architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md). Both are carried by this existing MASTER proposal lane and remain subordinate to POINT-0/GOLDEN and NEXT-051. OUT/IN remain separately authorized and receipted paths on the same Connection ID; merge follows validation and owner authorization. No production ON, live transfer, or merge is claimed.
+
+
+## Owner-directed project execution simulation — 2026-12-04
+The sanitized owner-message/correction protocol and two simulation layers are linked here: [OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001](OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001.md). This is a subordinate reference under the same POINT-0/GOLDEN → CURRENT-145 → NEXT-051 root and shared Connection ID. MASTER remains a sanitized reference/training mirror and does not receive private RAHM runtime data.
