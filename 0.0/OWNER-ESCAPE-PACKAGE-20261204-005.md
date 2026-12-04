@@ -93,3 +93,14 @@ This is the minimum known-open set, not a claim that no other obligations exist.
 - `MERGED` and `PRODUCTION_ON` are separate owner-controlled transitions.
 
 **No gate is closed by this package. No merge, promotion, production activation, delivery ACK, or owner approval is claimed.**
+
+
+## 8. Latest MAIN audit follow-up — exact head and terminal result
+
+- Current MAIN PR #234 head at follow-up: `f0891145f15d4c8f3fc70c60226d02d1737f7643`.
+- Latest exact-head Living Architecture Audit: [run 47332724552](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47332724552), completed 2026-12-04T12:17:23Z (15:47:23 Asia/Tehran): **FAILURE** at step 21, `Upload inspectable audit evidence`.
+- Steps 1–20 all succeeded on this exact head, including timestamp semantics, Copy3→RAHM→MASTER→MAIN receipt validation, durable host adapter and RAHM chain checks.
+- The artifact list is empty; the upload failure remains the same GitHub Actions storage quota exhaustion. Therefore MAIN Living Architecture Audit remains **NOT PASS**.
+- This run is bound to SHA `f0891145f15d4c8f3fc70c60226d02d1737f7643`. Any later candidate head requires its own run and artifact read-back.
+
+This addendum updates the earlier package capture; it does not close the audit gate or imply owner approval.
