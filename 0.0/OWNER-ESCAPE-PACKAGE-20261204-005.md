@@ -179,3 +179,15 @@ Copy3 [run 47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-fo
 MAIN proposal head `3bc1c03dc3c4ce56fbeeb1e45687e1cc8a5dbb1b`; Living Architecture Audit [47337493583](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47337493583) completed FAILURE. Steps 1–20 and the new checksum-manifest step passed; 19 files were prepared, but GitHub again rejected upload due artifact storage quota. Artifact list empty; no independent download/read-back. POINT-0 and Security/Promotion passed. Therefore full MAIN audit remains NOT PASS.
 
 The 7-day retention/compression/checksum workflow change is on the proposal branch but does not release existing artifact storage. Inventory API reported 41,103 entries; no historical evidence was deleted. Cleanup requires separate owner approval.
+
+
+## 16. Latest exact-head MAIN audit — 2026-12-04 12:48Z
+
+- Current MAIN PR #234 head: `9265874af9db3aee4916f2b7b36e5cc72eb38096`.
+- Living Architecture Audit [run 47337666734](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47337666734): COMPLETED / FAILURE on that exact head.
+- All audit steps before artifact upload succeeded, including the exact-head metadata and SHA256SUMS manifest step.
+- Upload prepared 19 files, but GitHub again returned `Artifact storage quota has been hit`; artifact list is empty, so no download/read-back is possible.
+- POINT-0 and Security/Promotion conformance on this head: SUCCESS.
+- **MAIN audit remains NOT PASS.** This is the latest exact-head result at this capture.
+
+The 7-day retention/checksum/compression change is present on the MAIN proposal branch but cannot retroactively release old artifact storage. The inventory query returned 41,103 artifact entries. No historical artifacts were deleted. A deletion/cleanup plan requires a separate explicit owner decision; otherwise wait for GitHub's quota recalculation/expiry and retry on the then-current head.
