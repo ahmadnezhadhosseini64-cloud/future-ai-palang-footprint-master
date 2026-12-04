@@ -77,3 +77,9 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - [PIN / FOLLOW / OPEN-GATE simulation anchor](0.0/anchors/PALANG-PIN-FOLLOW-OPEN-GATES-SIMULATION-20261204-001.md)
 - This is a sanitized proposal-branch mirror of the exact Copy3 PR #6 simulation anchor. It creates no root, queue, ledger, bridge or connection. The only active living task register remains MAIN Issue #218 / NEXT-051.
 - All known unresolved gates remain OPEN; see anchor for blockers and next evidence. No default-branch integration, live GPR PASS, delivery ACK, independent HOST-002 recovery, or production activation is implied.
+
+
+## Golden Blooming Point / 0.0
+- [PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001](0.0/anchors/PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001.md)
+- [Time binding](architecture/BEHAVIOR-TRACE/TIME-BINDING-PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001.md)
+- Parent remains POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → existing GPR. This is a child point, not a new root or queue.
