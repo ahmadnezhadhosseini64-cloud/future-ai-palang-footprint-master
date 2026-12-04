@@ -142,3 +142,10 @@ Current mode is `ON-VALIDATION` only. This approval covers read-only inspection,
 MAIN artifact inventory API reported `total_count = 41,103` entries; the sampled first page contains many 90-day, multi-megabyte audit artifacts. The MAIN audit workflow proposal now writes exact-head metadata and a SHA256SUMS manifest, compresses at level 9 and reduces future retention from 90 to 7 days. Workflow change commit: `1811f68a8318bad5bf36894824067a631c9e548f`.
 
 No old evidence was deleted and current quota has not been shown to be free. Latest completed MAIN audit run [47333014144](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47333014144) on SHA `00f1cc4d41abd18d414afca99560d81050217ac4` failed at artifact upload; no artifact was available for read-back. The new workflow change requires its own exact-head audit run and real artifact read-back before MAIN can PASS.
+
+
+## 13. Copy3 artifact-quota simulation — exact result
+
+Copy3 selected PR #6 exact head `8ebc1721047a1643b0aff54f2b1799395243d12a` passed [workflow 47337079327](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47337079327): **23 tests / OK**. The added offline cases verify that upload quota failure, missing artifact ID, missing read-back, or mismatched audit head keep the artifact sub-gate OPEN; a fully matching exact-head artifact proof can pass only that sub-gate.
+
+This is simulation only. It does not release MAIN storage quota or establish a real MAIN artifact.
