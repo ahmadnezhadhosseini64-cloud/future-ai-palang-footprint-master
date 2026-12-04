@@ -143,3 +143,8 @@ The owner approved bounded continuation and validation on 2026-12-04 16:08 Asia/
 - No always-on background monitoring is claimed unless a real scheduled/triggered run and its receipt exist.
 
 Owner decision page: `OWNER-DECISION-PAGE-20261204-007.md`.
+
+
+## Owner decision page 007 — shared root and seven decisions
+
+[OWNER-DECISION-PAGE-20261204-007](../OWNER-DECISION-PAGE-20261204-007.md) is the owner-approved bounded ON-VALIDATION decision surface. It preserves the same POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → existing GPR and Connection ID. SW-01 through SW-05 are ON for bounded continuity, Eye/Hunter, read-only audit and simulation; SW-06 and SW-07 remain OFF/OPEN for live correction-002/GPR/ACK and merge/promotion/production. No gate is closed by this anchor.
