@@ -43,7 +43,7 @@ The owner correction `OWNER-DIRECTION-CORRECTION-20261204-002` is durably persis
 Therefore:
 - Private persistence/read-back: **PASS**.
 - Project application to live worker/transport behavior: **OPEN / NOT PROVEN**.
-- Simulation application in Copy3: a dedicated exact correction-002 test has been added to the existing selected Copy3 candidate; its exact-head workflow result is pending at this package capture.
+- Copy3 simulation application: **PASS** on test commit `592a06ab6811f12177f8c233037b64794eedebe6`; [exact-head workflow 47332478428](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47332478428) passed 14/14 tests, including the dedicated correction-002 case. The later Copy3 head `c2d6aa136d6eba2ddaa7ba9a4685ce9715de5f18` adds only the simulation-anchor receipt; the test-file blob is unchanged (`3a49a580fd84f9b3732eebaa8da7ad8156a70c84).
 - No live GPR transfer, receiver ACK, owner-device delivery, or host admission is inferred.
 
 Raw owner direction and private receipt payloads remain in RAHM. This MASTER copy carries only sanitized identifiers, statuses, and public-safe references.
