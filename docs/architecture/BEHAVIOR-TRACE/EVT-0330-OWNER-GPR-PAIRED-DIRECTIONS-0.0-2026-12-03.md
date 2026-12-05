@@ -22,7 +22,7 @@ The owner asked to connect the mother repository and the shared root of four rep
 
 ## Work authorized and performed in this turn
 
-The same contract, event and time-binding files are added to the existing proposal branches for MAIN PR #231, MASTER PR #10, RAHM PR #33, and Copy3 PR #6. The common-root charter and reference index are updated on those same branches to point to the 0.0 child contract. No default branch is written, no PR is merged, no production switch is activated, no credentials are created or changed, and no host is admitted.
+The same contract, event and time-binding files are added to the existing proposal branches for MAIN PR #231, MASTER PR #10, private RAHM proposal, and Copy3 PR #6. The common-root charter and reference index are updated on those same branches to point to the 0.0 child contract. No default branch is written, no PR is merged, no production switch is activated, no credentials are created or changed, and no host is admitted.
 
 ## Current proof boundary
 
