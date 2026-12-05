@@ -10,7 +10,7 @@ MANIFEST = json.loads((PACKAGE / "MASTER-MIRROR-MANIFEST.json").read_text(encodi
 EXTRACTION = json.loads((PACKAGE / "RAHM-EXTRACTION-MANIFEST.json").read_text(encoding="utf-8"))
 
 PRIVATE_MARKERS = (
-    "ahmadnezhadhosseini64-cloud/palang-footprint\\"",
+    'ahmadnezhadhosseini64-cloud/palang-footprint"',
     "autonomy/pl-intake-durable-adapter",
     "workflow_run_id",
     "47216003564",
