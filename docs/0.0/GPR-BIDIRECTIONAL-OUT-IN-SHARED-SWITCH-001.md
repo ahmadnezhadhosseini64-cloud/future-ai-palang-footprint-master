@@ -70,7 +70,7 @@ One-direction PASS is not a bidirectional PASS. The shared connection is eligibl
 ## 5. Existing implementation alignment and known gaps
 
 - Copy2 PR #20 is the existing executable GPR adapter / gate prototype. Its current direction allowlist is PL/Copy2 → MAIN for OUT and MAIN → PL/Copy2 for IN, matching this convention.
-- PR #20 exact-head prototype CI has 47/47 tests PASS and a clean Git-archive rerun 47/47 PASS on HEAD `7f096defdee4c107c1945a4f1207461a3c4b9f5f` (run `47036154683`). The tests use a Fake GitHub API and unit-only HMAC key material.
+- PR #20 exact-head prototype CI has 47/47 tests PASS and a clean Git-archive rerun 47/47 PASS on HEAD `7f096defdee4c107c1945a4f1207461a3c4b9f5f` (run `[private receipt identifier withheld]`). The tests use a Fake GitHub API and unit-only HMAC key material.
 - No live token or production HMAC key is provisioned in the prototype. Therefore no real OUT/IN transfer or production authentication is proven.
 - The prototype's durable JSONL ledger is single-writer and tamper-evident, not signed/authenticated or remotely replicated. A hash chain alone does not prevent a privileged actor from rewriting the full ledger.
 - The current adapter allowlists MAIN and Copy2 only. MASTER and Copy3 are reference/observation roles, not silently added as transfer endpoints. Any additional endpoint requires an explicit owner-approved allowlist change, tests and a versioned root update.
