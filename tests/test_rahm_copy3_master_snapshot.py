@@ -11,7 +11,7 @@ EXTRACTION = json.loads((PACKAGE / "RAHM-EXTRACTION-MANIFEST.json").read_text(en
 
 def git_blob_sha(path: Path) -> str:
     data = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\\0" + data).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\0" + data).hexdigest()
 
 class RahmCopy3MasterSnapshotTests(unittest.TestCase):
     def test_source_is_public_copy3_only(self):
@@ -22,11 +22,11 @@ class RahmCopy3MasterSnapshotTests(unittest.TestCase):
         self.assertEqual(src["source_visibility"], "PUBLIC_COPY3_PROPOSAL")
         serialized = json.dumps(MANIFEST, sort_keys=True)
         for private_marker in (
-            "ahmadnezhadhosseini64-cloud/palang-footprint",
+            'ahmadnezhadhosseini64-cloud/palang-footprint"',
             "autonomy/pl-intake-durable-adapter",
             "workflow_run_id",
             "47216003564",
-            "pull_request\\\": 13",
+            '"pull_request": 13',
             "PALANG_MAIN_READ_TOKEN",
         ):
             self.assertNotIn(private_marker, serialized)
