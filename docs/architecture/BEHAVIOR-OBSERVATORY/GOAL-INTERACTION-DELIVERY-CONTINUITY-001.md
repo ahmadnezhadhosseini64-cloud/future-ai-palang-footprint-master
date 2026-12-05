@@ -39,10 +39,10 @@ Required route:
 The path is bidirectional for information but one-way for authority. Preserve A→B→C→A, A→C→B→A and direct A↔C on the one existing connection. Sender append is not receiver ACK. Missing credentials, endpoints or host access means SKIPPED/BLOCKED, never simulated success.
 
 ## 7. Current implementation evidence
-- RAHM PR #13: latest tested exact head a224f91898660d9b2e737669c0ba6eefa94ae430; 187/187 tests plus clean-workspace repeat; run 47165306405.
-- RAHM PR #34: fail-closed delivery state machine; 8 exact-head tests passed; the durable receipts are bound to the same PR #3 ledger through PR #13.
+- private RAHM proposal: latest tested exact head a224f91898660d9b2e737669c0ba6eefa94ae430; 187/187 tests plus clean-workspace repeat; run [private receipt identifier withheld].
+- private RAHM proposal: fail-closed delivery state machine; 8 exact-head tests passed; the durable receipts are bound to the same PR #3 ledger through PR #13.
 - Copy3 PR #7, MASTER PR #10 and MAIN PR #234 remain open Draft proposals; their own evidence/approval conditions apply.
-- Current live CL A/B/C transfer is skipped because PALANG_MAIN_READ_TOKEN is missing. External host recovery, live capture, client-render ACK, encryption-at-rest and production GPR remain OPEN / NOT VERIFIED.
+- Current live CL A/B/C transfer is skipped because PRIVATE_READ_CREDENTIAL is missing. External host recovery, live capture, client-render ACK, encryption-at-rest and production GPR remain OPEN / NOT VERIFIED.
 
 ## 8. Promotion rule
 No MASTER content promotes itself to MAIN. No host or automation self-admits, broadens permission, merges or activates production. Exact-head test success is evidence for that commit only, not owner approval.
