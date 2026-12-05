@@ -96,3 +96,12 @@ No raw owner prompt, credentials, private RAHM payloads or host secrets are carr
 - [PALANG-0.0-TASK-ENGINE-HAMMER-AUDIT-20261204-001](0.0/anchors/PALANG-0.0-TASK-ENGINE-HAMMER-AUDIT-20261204-001.md)
 - [Independent processing-time binding](architecture/BEHAVIOR-TRACE/TIME-BINDING-PALANG-0.0-TASK-ENGINE-HAMMER-AUDIT-20261204-001.md)
 - Same POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR and Connection ID. This is an append-only child audit; task execution and delivery gates remain OPEN.
+
+
+## Palang-Yaar operational birth and owner hand-off — sanitized proposal
+- [Palang-Yaar ↔ Palang initial operational birth point](0.0/anchors/PALANG-YAAR-PALANG-INITIAL-OPERATIONAL-BIRTH-20261204-001.md)
+- [Owner decision page 007](0.0/OWNER-DECISION-PAGE-20261204-007.md)
+- [Owner escape package 005 — sanitized status and open-gate hand-off](0.0/OWNER-ESCAPE-PACKAGE-20261204-005.md)
+- [Owner escape package 006 — sanitized merge-return and four-repository gate status](0.0/OWNER-ESCAPE-PACKAGE-20261204-006.md)
+
+These are public sanitized proposal references only. Private owner IN/OUT, RAHM receipts and credentials remain outside MASTER. No live transfer, owner-device ACK, independent Host-2 admission or production activation is implied.
