@@ -28,7 +28,7 @@ For current semantics, evidence and status, always re-read the canonical MAIN li
 Canonical MAIN receipt: [POINT-STAR ERROR latch/path hardening exact-head CI](../architecture/POINT-MOVEMENT/POINT-STAR-ERROR-LATCH-PATH-HARDENING-CI-RECEIPT-20261202-001.md).
 
 - Copy2 PR #30 is merged as `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`.
-- Exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`; GitHub Actions run `46842337112`, job `143325861497`; 63/63 tests PASS and PR identity guard PASS.
+- Exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`; GitHub Actions run `[private receipt identifier withheld]`, job `143325861497`; 63/63 tests PASS and PR identity guard PASS.
 - Hardening preserves `ERROR_OFF` across reconnect and rejects POSIX, Windows drive/UNC/backslash, and percent-encoded traversal paths.
 - This remains fixture/policy evidence only. No live Publisher Effect or persistent production switch is claimed.
 
