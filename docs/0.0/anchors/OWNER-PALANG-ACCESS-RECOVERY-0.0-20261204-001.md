@@ -142,7 +142,7 @@ This continuation is written only to the existing proposal branches and existing
 | Lane | Existing PR | Proposal branch |
 |---|---:|---|
 | MAIN | #234 | `pl/point-0-0-delivery-integrity-crosslink-20261203` |
-| RAHM / private Copy2 | #36 | `owner/offline-point-20261204-001` |
+| RAHM / private Copy2 | #36 | `PRIVATE_RAHM_BRANCH` |
 | MASTER | #10 | `proposal/point-0-0-common-root-20261202` |
 | Copy3 | #7 | `proposal/point-0-0-common-root-20261202` |
 
