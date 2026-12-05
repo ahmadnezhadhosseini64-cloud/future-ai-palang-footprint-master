@@ -14,11 +14,11 @@ SW-01..SW-05 are ON for bounded continuity, Eye/Hunter observation and excavatio
 
 ## Current route evidence
 
-- Copy3 PR #6 head `a482f03a6631b58e6bacbeb4634dc4bc198f6289`; exact-head workflow [47346690935](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47346690935) passed 28/28 tests. GitHub still reports merge blocked; no independent approval/Code Owner review has been submitted.
-- RAHM PR #37 merged to default `main` at commit `eef6d1166c5638dfad4ccd8cdcbf41f51769dd78`, committer time `2026-12-04T13:44:34Z`. The same owner decision page blob `46174ed7b39dbe2334a774ca0332c0c8a74599d0` was fetched from the RAHM default branch.
+- Copy3 PR #6 head `a482f03a6631b58e6bacbeb4634dc4bc198f6289`; exact-head workflow [[private receipt identifier withheld]](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/[private receipt identifier withheld]) passed 28/28 tests. GitHub still reports merge blocked; no independent approval/Code Owner review has been submitted.
+- private RAHM proposal merged to default `main` at commit `eef6d1166c5638dfad4ccd8cdcbf41f51769dd78`, committer time `2026-12-04T13:44:34Z`. The same owner decision page blob `46174ed7b39dbe2334a774ca0332c0c8a74599d0` was fetched from the RAHM default branch.
 - **Order deviation:** RAHM merged before Copy3, contrary to Copy3→RAHM→MASTER→MAIN. It is recorded as `OWNER-MERGE-ORDER-DEVIATION-20261204-001`; no automatic revert is performed.
 - MASTER PR #11 remains Draft/Open at head `fbd632599edcf39688307dc183e3a901f7830968`; held.
-- MAIN PR #234 remains Draft/Open at head `66ed8a8cb93adba2ab0b01f488ea500d4b55cdc7`. POINT-0 and Security/Promotion passed; Living Architecture Audit [47347106331](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/47347106331) failed at Artifact upload due exhausted Actions quota. Artifact list empty, no read-back; full audit NOT PASS.
+- MAIN PR #234 remains Draft/Open at head `66ed8a8cb93adba2ab0b01f488ea500d4b55cdc7`. POINT-0 and Security/Promotion passed; Living Architecture Audit [[private receipt identifier withheld]](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/actions/runs/[private receipt identifier withheld]) failed at Artifact upload due exhausted Actions quota. Artifact list empty, no read-back; full audit NOT PASS.
 
 ## Correction 002
 
