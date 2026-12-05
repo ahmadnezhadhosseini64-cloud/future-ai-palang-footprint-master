@@ -86,7 +86,7 @@ An external agent with a verified identity receipt and owner admission may submi
 
 ## 14. POINT-STAR hardening read-back
 
-Copy2 PR [#30](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/pull/30) merged with exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`, merge SHA `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. GitHub Actions run `46842337112` / job `143325861497` passed **63 tests** and the exact PR identity guard.
+Copy2 PR [#30]([private RAHM evidence reference withheld]) merged with exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`, merge SHA `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. GitHub Actions run `[private receipt identifier withheld]` / job `143325861497` passed **63 tests** and the exact PR identity guard.
 
 The daily task engine must preserve `ERROR_OFF` as a latched state after reconnect and reject unsafe external-agent path scope across POSIX, Windows, UNC and percent-encoded forms. The engine may resume observability and read-only reconciliation; it may not clear the error latch, restore ON, accept PR→PL or promote. Only the owner can authorize restoration on the same Connection ID after tests, exact read-back and recovery proof.
 
