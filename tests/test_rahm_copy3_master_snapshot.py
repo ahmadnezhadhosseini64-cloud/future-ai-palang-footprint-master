@@ -13,14 +13,14 @@ EXTRACTION = json.loads((PACKAGE / "RAHM-EXTRACTION-MANIFEST.json").read_text(en
 PRIVATE_PATTERNS = (
     re.compile(r"/palang-footprint(?!-lab)", re.IGNORECASE),
     re.compile(r"autonomy/|owner/offline-point", re.IGNORECASE),
-    re.compile(r"workflow_run_id|\\b\\d{10,11}\\b", re.IGNORECASE),
+    re.compile(r"workflow_run_id|[0-9]{10,11}", re.IGNORECASE),
     re.compile(r"04-COPY-LANES", re.IGNORECASE),
     re.compile(r"READ_TOKEN|BEGIN PRIVATE KEY", re.IGNORECASE),
 )
 
 def git_blob_sha(path: Path) -> str:
     data = path.read_bytes()
-    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + b"\\0" + data).hexdigest()
+    return hashlib.sha1(b"blob " + str(len(data)).encode("ascii") + bytes([0]) + data).hexdigest()
 
 def assert_public_only(testcase, value):
     for pattern in PRIVATE_PATTERNS:
