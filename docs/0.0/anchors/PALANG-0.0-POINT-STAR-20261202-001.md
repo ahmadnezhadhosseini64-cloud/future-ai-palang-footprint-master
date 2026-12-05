@@ -37,7 +37,7 @@ Backward movement means trace/read-back to the previous verified point. It is no
 
 - [Sticky ERROR_OFF and path-scope hardening receipt](../../architecture/POINT-MOVEMENT/POINT-STAR-ERROR-LATCH-PATH-HARDENING-CI-RECEIPT-20261202-001.md)
 - Copy2 PR #30: exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`; merged `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`.
-- GitHub Actions run `46842337112`, job `143325861497`: 63/63 tests PASS and PR identity guard PASS.
+- GitHub Actions run `[private receipt identifier withheld]`, job `143325861497`: 63/63 tests PASS and PR identity guard PASS.
 - This strengthens the same POINT-STAR and shared Connection ID; it creates no new root, queue, point family or switch. Runtime production state remains NOT VERIFIED.
 
 
