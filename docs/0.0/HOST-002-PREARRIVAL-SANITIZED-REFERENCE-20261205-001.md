@@ -24,3 +24,11 @@ This reference does not contain raw owner conversations, private IN/OUT payloads
 ## Promotion boundary
 
 This is a sanitized proposal-branch mirror. It is not integrated into MASTER default `main`, MAIN, or production. Every updated source HEAD requires fresh validation and read-back. The owner alone decides whether any exact candidate may be promoted.
+
+
+## Latest Copy3 candidate revalidation
+- Latest Copy3 HEAD: `b7aea8ef68f3d6f24bbab30d2f4241563a6a6919`.
+- Exact-head CI: [Copy3 run #47](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47517283720), SUCCESS.
+- Test completion: `2026-12-05T12:00:00.918434Z` UTC.
+- 11 readiness tests and 23 route/Host-002 simulator tests PASS.
+- External-fork enforcement remains SKIPPED because no genuine external fork PR was submitted. This is not a real Host-2 admission.
