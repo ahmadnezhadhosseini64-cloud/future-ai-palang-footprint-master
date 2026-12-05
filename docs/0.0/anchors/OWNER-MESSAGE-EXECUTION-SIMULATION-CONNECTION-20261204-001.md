@@ -126,7 +126,7 @@ MASTER carries the stable, sanitized contract and validation expectations. It do
 
 ## Consolidated owner deliverable 003 — workflow now completed
 
-- Final owner package under the same 0.0 root: [OWNER-PACKAGE-20261204-003.md](https://github.com/PRIVATE_RAHM_COPY2/blob/owner/offline-point-20261204-001/docs/0.0/OWNER-PACKAGE-20261204-003.md).
+- Final owner package under the same 0.0 root: [OWNER-PACKAGE-20261204-003.md](https://github.com/PRIVATE_RAHM_COPY2/blob/PRIVATE_RAHM_BRANCH).
 - Owner correction IN `[private receipt identifier withheld]` and same-task revision `[private receipt identifier withheld]` are both included with exact read-back in final workflow receipt [[private receipt identifier withheld]]([private RAHM evidence reference withheld]).
 - Private PL workflow [[private receipt identifier withheld]]([private RAHM evidence reference withheld]) completed SUCCESS / DONE WITH EVIDENCE: 230 primary and 230 clean-workspace tests at its exact checked-out SHA; owner input/revision read-back succeeded. Live CL A/B/C transport and receiver ACK step was SKIPPED, not PASS; quota_count=0.
 - Private Copy2 current candidate HEAD `6df5c1d205cffa0cf7988cb4b20bf4282d66e9c4` passed [exact-head run [private receipt identifier withheld]]([private RAHM evidence reference withheld]): 190/190 primary and 190/190 clean workspace on the same SHA; five compensation receipts checked through the live Actions API.
