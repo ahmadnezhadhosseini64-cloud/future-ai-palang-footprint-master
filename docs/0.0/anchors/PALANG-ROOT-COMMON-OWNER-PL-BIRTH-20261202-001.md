@@ -168,9 +168,9 @@ Canonical child model: [POINT-STAR outage/reconnect + external-agent boundary](.
 
 The first live review covered all seven open Copy3 PRs on their exact current head SHAs. Palang Yaar classified three positive candidates (#3, #5, #7), three duplicates (#1, #4, #6), and one bad/unsafe candidate (#2). The unsafe finding is preserved as a PL negative/adversarial test instead of being discarded.
 
-- [Seven-PR machine-readable triage receipt](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.json)
-- [Seven-PR triage summary](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.md)
-- [Exact-head RAHM CI: 115 tests PASS](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47087577820)
+- [Seven-PR machine-readable triage receipt](https://github.com/PRIVATE_RAHM_COPY2/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.json)
+- [Seven-PR triage summary](https://github.com/PRIVATE_RAHM_COPY2/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.md)
+- [Exact-head RAHM CI: 115 tests PASS]([private RAHM evidence reference withheld])
 
 PR #2's earlier 10-test CI passed but missed percent-encoded traversal strings accepted by its path validator; Palang preserved this as a negative security test. PR #3's exact-head 22 tests passed, while the actual independent fork-host workflow was SKIPPED. No independent second-host cold-start is claimed.
 
@@ -179,14 +179,14 @@ This receipt is evidence under the existing NEXT-051 and existing GPR connection
 
 ### PL extraction follow-up — PR #2 path guard (2026-12-03)
 
-Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a hardened RAHM candidate, with seven focused regression tests. The exact extraction receipt is [COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/blob/0eae1209aa38fc5f5090a99c5c5d9a17d1d12c13/evidence/COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json). The latest exact-head RAHM test receipt [47088169243](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/actions/runs/47088169243) passed **122 tests** on SHA `a1dd39b0ac1699ae631783d7de506f13514c132e`. This remains a Copy2/RAHM candidate; it has not replaced the public Copy3 validator and has not been merged or promoted.
+Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a hardened RAHM candidate, with seven focused regression tests. The exact extraction receipt is [COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json](https://github.com/PRIVATE_RAHM_COPY2/blob/0eae1209aa38fc5f5090a99c5c5d9a17d1d12c13/evidence/COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json). The latest exact-head RAHM test receipt [[private receipt identifier withheld]]([private RAHM evidence reference withheld]) passed **122 tests** on SHA `a1dd39b0ac1699ae631783d7de506f13514c132e`. This remains a Copy2/RAHM candidate; it has not replaced the public Copy3 validator and has not been merged or promoted.
 
 
 ## MASTER — training and host-readiness validation lane (owner direction 2026-12-03)
 
 - MASTER retains its foundational reference-mirror role and gains an additive training/validation function in its proposal lane: [PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001](../architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md).
 - Staged route (triage-first, owner-controlled): Copy3 open PR proposal → Palang-first triage and extraction in private RAHM/Copy2 → sanitized MASTER reference mirror and host training/validation → MAIN canonical owner audit/decision.
-- Current linked candidates: Copy3 PR #7 (`cedfb47f24080ab8858b20817f462f96d8bb268c`) → RAHM PL ledger/goal/delivery PR #13 (`a224f91898660d9b2e737669c0ba6eefa94ae430`, 187/187 CI PASS including clean-workspace repeat; run `47164244049`) and delivery state-machine PR #34 → this MASTER PR #10 (`307785411bab9da4024b7912dbd80af26e9b68a9`, host-training validation PASS) → MAIN pointer PR #234 (`251e447019e09f51310fae34c7d1e8dd46c945b9`). All proposals remain unmerged; each stage requires its own read-back and approval gate.
+- Current linked candidates: Copy3 PR #7 (`cedfb47f24080ab8858b20817f462f96d8bb268c`) → RAHM PL ledger/goal/delivery PR #13 (`a224f91898660d9b2e737669c0ba6eefa94ae430`, 187/187 CI PASS including clean-workspace repeat; run `[private receipt identifier withheld]`) and delivery state-machine PR #34 → this MASTER PR #10 (`307785411bab9da4024b7912dbd80af26e9b68a9`, host-training validation PASS) → MAIN pointer PR #234 (`251e447019e09f51310fae34c7d1e8dd46c945b9`). All proposals remain unmerged; each stage requires its own read-back and approval gate.
 - Palang Yaar is both technical supervisor/auditor and the simulated new host for training. The self-host receipt remains DECLARED_NOT_AUTHENTICATED and independent_host=false; it never counts as a genuine second host.
 - The Copy3 open proposal policy is mirrored at [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](../architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md).
 - MAIN changes only after the owner's exact-head review and explicit decision. No automatic PR→PL, merge, or promotion is implied.
