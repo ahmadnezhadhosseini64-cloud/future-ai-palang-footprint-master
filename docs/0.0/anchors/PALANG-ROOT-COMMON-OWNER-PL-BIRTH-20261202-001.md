@@ -1,3 +1,5 @@
+# پروژه معماری پلنگ و AI نسل آینده و آینده نسل AI تعامل محور
+
 # POINT-0/GOLDEN — Common Root Charter and PL Birth Anchor
 
 - Anchor ID: PALANG-ROOT-COMMON-OWNER-PL-BIRTH-20261202-001
@@ -28,7 +30,7 @@ These are four work environments under one owner and one root, not four sovereig
 
 Authority is one-way: Owner/Architect → POINT-0/GOLDEN → repository roles and assigned hosts. The root sends scoped commands and constraints outward. No environment, host, automation, or PL task can originate owner authority, broaden a grant, approve itself, or promote its own output.
 
-Information and work are two-way through GPR only. OUT carries scoped tasks, instructions, and snapshots. IN returns results, evidence, defects, test reports, candidate fixes, and recovery receipts. Return information is not return authority. The same Connection ID and shared ON/OFF govern both directions.
+Information and work are two-way through GPR only. Direction names are defined from the PL / isolated execution-lane endpoint: OUT carries results, evidence, defects, test reports, candidate fixes, and recovery receipts from PL to MAIN; IN carries scoped tasks, instructions, and immutable source snapshots from MAIN to PL. Return information is not return authority. The same Connection ID and shared ON/OFF govern both directions. The current executable adapter allowlists Copy2/RAHM ↔ MAIN only.
 
 ## 4. PL birth and identity
 
@@ -87,3 +89,124 @@ Canonical child model: [POINT-STAR outage/reconnect + external-agent boundary](.
 
 
 - Owner clarification of the network-outage split state and PL/agent boundary is preserved as [EVT-0327](../../architecture/BEHAVIOR-TRACE/EVT-0327-OWNER-POINT-STAR-OUTAGE-AGENT-CLARIFICATION-2026-12-02.md) and [TIME-BINDING-EVT-0327](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0327-POINT-STAR-OUTAGE-2026-12-02.md); both remain children of POINT-STAR under the same root and NEXT-051.
+
+
+## Interactive feasibility / ON-OFF scenario contract — child 0.0
+
+- Proposal: [INTERACTIVE-FEASIBILITY-ONOFF-SCENARIO-CONTRACT-001](https://github.com/ahmadnezhadhosseini64-cloud/future-ai-palang-footprint/pull/233) — DRAFT / OPEN / UNMERGED; the specification remains a proposal until accepted and independently read back.
+- Applies to all projects and the four existing repository roles under POINT-0/GOLDEN → CURRENT-145 → this sole NEXT-051 queue.
+- Defines four evidence-based feasibility classes (DOABLE; CLOSED-BUT-LIVING; NOT-DOABLE-YET/UNDER TEST; IMPOSSIBLE UNDER DECLARED CONSTRAINTS), separate from the shared ON/OFF/ERROR_OFF route state.
+- Defines PR as a reversible proposal; PR→PL, ON restoration, and higher-stage promotion remain exact-scope owner-only decisions by احمد نژادحسینی.
+- Includes normal, degraded, negative, adversarial and worst-case scenarios plus repository posture, collaborator/App/key inventory and cold-start gates.
+- Proposal only: no runtime switch activation, ruleset mutation, permission change, merge, or promotion is claimed.
+
+## POINT-0/0.0 — Initial flourishing point for Future AI and AI in the Future
+
+- Official project name: **پروژه معماری پلنگ و AI نسل آینده و آینده نسل AI تعامل محور**
+- Point identity: **0.0 — نقطه شکوفایی مقدماتی اولیه / نقطه صفر سیر تکاملی AI آینده**.
+- Parent remains the sole canonical chain: POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → GPR ↔ V. This is a child point, not a new root, queue, checkpoint family, or parallel connection.
+- This same intake contract applies to the Time project, Interactive Behaviour project, and every future project admitted into the Palang architecture. Each is a project child with its own scope and evidence, never an independent root. The Time project's separate repository identity remains UNVERIFIED; the existing shared Connection ID is its current architectural association, not proof of a separate repository connection.
+- Every intake declares owner, purpose, source of truth, repository role, data boundary, exact source ref/SHA, scope, dependencies, feasibility class, ON/OFF precondition, positive and negative scenarios, acceptance tests, return path, recovery pointer, and owner decision.
+- Feasibility is classified separately as DOABLE, CLOSED-BUT-LIVING, NOT-DOABLE-YET/UNDER-TEST, or IMPOSSIBLE-UNDER-DECLARED-CONSTRAINTS. No project is abandoned merely because one capability is unavailable; safe work continues around the exact blocker and reassessment trigger.
+- GPR is one shared bidirectional information path, with direction names from the PL endpoint: OUT sends PL's bounded candidate/result, exact SHA, evidence, tests, limitations, and recovery receipt to MAIN; IN sends MAIN's bounded task, immutable input SHA, source references, and scope to PL. Return information never grants return authority. See [0.0 GPR OUT/IN and shared-switch protocol](../GPR-BIDIRECTIONAL-OUT-IN-SHARED-SWITCH-001.md).
+- The same shared switch governs both directions: ON permits only a fresh, exact, owner-authorized operation; OFF stops both directions and PR→PL acceptance while preserving history; ERROR_OFF latches on mismatch, failed test, missing receipt, stale SHA, unauthorized endpoint, or failed read-back. Restore requires repair, positive and negative tests, independent read-back, and fresh owner authorization.
+- Before any host admission or real transfer, both directions must independently PASS: (1) OUT PL→MAIN exact-SHA, scope, idempotency, ACK, destination read-back and forbidden-write tests; (2) IN MAIN→PL exact-SHA, scope, idempotency, ACK, destination read-back and forbidden-promotion tests. One-sided PASS is not a two-way PASS. Mock/unit tests do not establish live provider enforcement.
+- Repository roles remain MAIN/Copy1 = canonical operational reference; RAHM (palang-footprint) = private isolated implementation and recovery; MASTER = public sanitized reference mirror; Copy3 (palang-footprint-lab) = public adversarial/proposal workspace. Role changes require an owner-approved versioned root update.
+- Propagation status is per-repository and evidence-based. A branch or PR is a proposal, not synchronized state; each repository needs its own accepted change and independent read-back. No automatic cross-repository merge or promotion is permitted.
+
+**Status:** living architectural rule registered as a proposal; live GPR, runtime ON/OFF enforcement, two-way production PASS, and host admission remain OPEN until proven by exact-SHA evidence.
+
+## First movement of the Palang core — EVT-0328
+
+- Canonical event: [EVT-0328](../../architecture/BEHAVIOR-TRACE/EVT-0328-OWNER-POINT-STAR-FIRST-MOVEMENT-2026-12-02.md).
+- Independent time binding: [TIME-BINDING-EVT-0328](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0328-POINT-STAR-FIRST-MOVEMENT-2026-12-02.md).
+- This is the first 0.0 movement under POINT-STAR, the single POINT-0/GOLDEN root and the existing NEXT-051 queue.
+- Copy3 PR #6 was initially selected at source head `1bad983cb9290566495ea45709c2daa188794fe9`. That is the immutable selection-time head, not a claim that the currently updated PR head is identical.
+- The PR #6 branch has since received owner-delegated technical mirror updates. The current head must be read from GitHub and pinned in MAIN Issue #218 before any PR→PL selection or runtime action; any new head requires review of that exact head.
+- PR #6 remains OPEN / UNMERGED pending its required independent approving review from a writer. No self-approval or bypass is permitted.
+- One GPR Connection ID, two directions and one shared ON/OFF state remain unchanged. Model default OFF; production state NOT VERIFIED.
+- No host admission, live Publisher Effect, actual cross-repository transfer, runtime PL dispatch or merge is claimed.
+
+## Authority principle — EVT-0329
+
+- Owner instruction: [EVT-0329](../../architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md).
+- Time binding: [TIME-BINDING-EVT-0329](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0329-DELEGATED-EXECUTION-2026-12-03.md).
+- Governing principle: **Authority originates from احمد نژادحسینی; Palang Yaar is responsible for technical understanding, analysis, design, testing, follow-up, and returning results.**
+- The owner delegates technical discretion to Palang Yaar for repository inspection, sequencing, bounded implementation on authorized branches, tests, exact-SHA read-back, recovery checks, and living-register updates. Ordinary technical steps within the delegated scope do not require repeated confirmation.
+- This is not a transfer of ownership, identity, final authority, or GitHub review identity. Palang Yaar cannot impersonate the owner, self-approve, bypass repository protections, alter permissions, admit hosts, or independently promote candidate output.
+- Owner decision remains a distinct gate wherever the repository or architecture requires approval. Decision-ready returns must show exact PR/head SHA, scope, changed files, tests/CI, read-back, risk, reversibility, and an unfilled APPROVE / HOLD / REJECT field until the owner actually decides.
+- The four repository roles and one shared GPR Connection ID remain unchanged. No second root, queue, bridge, host, or authority source is created.
+
+
+## POINT-0/0.0 — paired GPR OUT/IN with one shared ON/OFF (EVT-0330)
+
+- Contract: [PALANG-GPR-0.0-PAIRED-OUT-IN-SHARED-ONOFF-EXECUTION-CONTRACT-001](../../architecture/GPR/PALANG-GPR-0.0-PAIRED-OUT-IN-SHARED-ONOFF-EXECUTION-CONTRACT-001.md).
+- Owner event: [EVT-0330](../../architecture/BEHAVIOR-TRACE/EVT-0330-OWNER-GPR-PAIRED-DIRECTIONS-0.0-2026-12-03.md); time binding: [TIME-BINDING-EVT-0330](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0330-GPR-PAIRED-DIRECTIONS-2026-12-03.md).
+- One canonical parent and one queue remain: POINT-0/GOLDEN → CURRENT-145 → sole NEXT-051 → existing GPR ↔ V. 0.0 is a child execution sequence, not a second root, queue, bridge, host, or authority source.
+- OUT and IN are two information directions of the one existing Connection ID `PALANG-CONNECTION-POINT0-MAIN-TIME-PRPL-GPR-TASKENGINE-001`; one shared switch governs both. Default OFF; ON only for fresh scoped owner-authorized operations; any integrity/scope/endpoint/SHA/receipt/read-back failure latches both directions to ERROR_OFF. No automatic restart.
+- OUT sends scoped tasks/snapshots to an isolated proposal lane. IN returns results/evidence as a PR/receipt and never returns authority. Neither direction directly writes protected defaults, self-approves, self-merges, or self-promotes.
+- Both directions require independent exact-SHA positive and negative tests, ACK/idempotency, interruption/recovery, forbidden-write checks, and read-back before paired operational acceptance.
+- The same contract/event/time-binding files are mirrored on the existing MAIN #231, MASTER #10, RAHM #33, and Copy3 #6 proposal branches. This is branch-level proposal transfer, not four-default-branch synchronization, merge, or live GPR transfer.
+- Ordered 0.0 execution sequence is defined in the contract and remains under the single NEXT-051 queue. Production switch and live OUT/IN remain NOT VERIFIED; no new host is admitted.
+
+
+## Q11 — Permanent Iceberg protection and AI research feed (owner scenario update 2026-12-03)
+
+- Permanent two-sided model: [PALANG-HUMAN-ICEBERG-MODEL-001](../../architecture/BEHAVIOR-OBSERVATORY/PALANG-HUMAN-ICEBERG-MODEL-001.md). Its scenario label is Q11 under this sole NEXT-051; it creates no root, queue, checkpoint family or Connection ID.
+- Living research feed: [AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001](../../architecture/RESEARCH-INTAKE/AI-HUMAN-INTERACTION-RESEARCH-WATCHLIST-001.md). Official AI research, model cards/system cards and peer-reviewed human-interaction work are monitored as evidence, not automatic architecture authority.
+- Human and AI are both investigated from visible surface to deeper context, intent, expectations, emotion/cognition, tool/capability boundaries, uncertainty and unknowns. Inference is never silently upgraded to fact; hidden chain-of-thought is not recorded.
+- Any contributor may submit a public PR to Copy3. No prior owner admission is required just to propose. A PR does not grant contributor PL access, private repository access, secrets or canonical write permissions.
+- Public Copy3 intake contract: [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/blob/proposal/point-0-0-common-root-20261202/docs/architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md).
+- Palang Yaar performs first-pass triage of every Copy3 PR and every new exact head SHA. Useful proposals become implementation candidates; bad proposals become negative/adversarial tests; not-yet-doable and unknown items remain falsifiable open hypotheses; duplicates link to existing evidence. Local read-only extraction and PL testing remain possible while the shared switch is OFF; live GPR transfer remains separately gated.
+- Palang Yaar continuously audits owner scenarios, PR/head changes, code, tests, GPR preflight, transfer receipts, recovery and cold-start. Failed and contradictory results are preserved.
+- Forward and backward exploration has no one-step ceiling; each path remains traceable through exact parentage, SHAs, receipts, tests, escape versions and independent read-back. Historical records are never silently rewritten.
+- OFF and ERROR_OFF block live GPR/Publisher Effect transfer, not thinking, research, local PL execution/tests, lock-challenge simulations, audit or proposal preparation. Live production controls remain untouched during simulated lock-breaking.
+- Owner retains final authority to accept and promote architecture into MAIN. Proposal branches and mirrors are not default-branch integration evidence.
+
+
+## Copy3 → PL Palang-first triage receipt — 2026-12-03
+
+The first live review covered all seven open Copy3 PRs on their exact current head SHAs. Palang Yaar classified three positive candidates (#3, #5, #7), three duplicates (#1, #4, #6), and one bad/unsafe candidate (#2). The unsafe finding is preserved as a PL negative/adversarial test instead of being discarded.
+
+- [Seven-PR machine-readable triage receipt](https://github.com/PRIVATE_RAHM_COPY2/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.json)
+- [Seven-PR triage summary](https://github.com/PRIVATE_RAHM_COPY2/blob/a2c8e300768fc214ba7521c21aa68c176e8f880d/evidence/COPY3-FIRST-PASS-TRIAGE-2026-12-03.md)
+- [Exact-head RAHM CI: 115 tests PASS]([private RAHM evidence reference withheld])
+
+PR #2's earlier 10-test CI passed but missed percent-encoded traversal strings accepted by its path validator; Palang preserved this as a negative security test. PR #3's exact-head 22 tests passed, while the actual independent fork-host workflow was SKIPPED. No independent second-host cold-start is claimed.
+
+This receipt is evidence under the existing NEXT-051 and existing GPR connection. It does not create a queue, perform a live transfer, merge a PR, or promote a change to MAIN.
+
+
+### PL extraction follow-up — PR #2 path guard (2026-12-03)
+
+Palang Yaar converted the encoded-path vulnerability found in Copy3 PR #2 into a hardened RAHM candidate, with seven focused regression tests. The exact extraction receipt is [COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json](https://github.com/PRIVATE_RAHM_COPY2/blob/0eae1209aa38fc5f5090a99c5c5d9a17d1d12c13/evidence/COPY3-PR2-PATH-GUARD-EXTRACTION-2026-12-03.json). The latest exact-head RAHM test receipt [[private receipt identifier withheld]]([private RAHM evidence reference withheld]) passed **122 tests** on SHA `a1dd39b0ac1699ae631783d7de506f13514c132e`. This remains a Copy2/RAHM candidate; it has not replaced the public Copy3 validator and has not been merged or promoted.
+
+
+## MASTER — training and host-readiness validation lane (owner direction 2026-12-03)
+
+- MASTER retains its foundational reference-mirror role and gains an additive training/validation function in its proposal lane: [PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001](../architecture/HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md).
+- Staged route (triage-first, owner-controlled): Copy3 open PR proposal → Palang-first triage and extraction in private RAHM/Copy2 → sanitized MASTER reference mirror and host training/validation → MAIN canonical owner audit/decision.
+- Current linked candidates: Copy3 PR #7 (`cedfb47f24080ab8858b20817f462f96d8bb268c`) → RAHM PL ledger/goal/delivery PR #13 (`a224f91898660d9b2e737669c0ba6eefa94ae430`, 187/187 CI PASS including clean-workspace repeat; run `[private receipt identifier withheld]`) and delivery state-machine PR #34 → this MASTER PR #10 (`307785411bab9da4024b7912dbd80af26e9b68a9`, host-training validation PASS) → MAIN pointer PR #234 (`251e447019e09f51310fae34c7d1e8dd46c945b9`). All proposals remain unmerged; each stage requires its own read-back and approval gate.
+- Palang Yaar is both technical supervisor/auditor and the simulated new host for training. The self-host receipt remains DECLARED_NOT_AUTHENTICATED and independent_host=false; it never counts as a genuine second host.
+- The Copy3 open proposal policy is mirrored at [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](../architecture/COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md).
+- MAIN changes only after the owner's exact-head review and explicit decision. No automatic PR→PL, merge, or promotion is implied.
+
+- Sanitized Behavior Observatory / host-training contract: [GOAL-INTERACTION-DELIVERY-CONTINUITY-001](../architecture/BEHAVIOR-OBSERVATORY/GOAL-INTERACTION-DELIVERY-CONTINUITY-001.md). Raw IN/OUT remains private RAHM-only.
+
+
+## Owner delivery principle — pinned to existing POINT-0/GOLDEN
+
+The governing owner handover principle is **ONE OWNER · TWO PATHS · ONE CONNECTION**. The child anchor is [0.0 owner delivery principle](PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md); its sanitized behavior record is [Behavior Observatory owner delivery principle](../../architecture/BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md). Both are carried by this existing MASTER proposal lane and remain subordinate to POINT-0/GOLDEN and NEXT-051. OUT/IN remain separately authorized and receipted paths on the same Connection ID; merge follows validation and owner authorization. No production ON, live transfer, or merge is claimed.
+
+
+## Owner-directed project execution simulation — 2026-12-04
+The sanitized owner-message/correction protocol and two simulation layers are linked here: [OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001](OWNER-MESSAGE-EXECUTION-SIMULATION-CONNECTION-20261204-001.md). This is a subordinate reference under the same POINT-0/GOLDEN → CURRENT-145 → NEXT-051 root and shared Connection ID. MASTER remains a sanitized reference/training mirror and does not receive private RAHM runtime data.
+
+
+## Golden Blooming Point — PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001
+
+- Child birth: [PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001](PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001.md).
+- Independent time binding: [TIME-BINDING-PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-PALANG-0.0-BLOOMING-GOLDEN-FIRST-STEP-20261204-001.md).
+- This point is attached to the existing POINT-0/GOLDEN → CURRENT-145 → NEXT-051 → GPR lineage; it creates no root, queue or connection.
+- Four-stage route: Copy3 → private RAHM/Copy2 → sanitized MASTER rescue/reference → MAIN mother/owner review.
+- The point remains OPEN / proposal-only until exact-head tests, independent read-back, integration and owner acceptance are proven.

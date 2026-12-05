@@ -165,11 +165,11 @@ The pure Copy2 switch evaluator/tests merged in Copy2 PRs #24/#25 are not a pers
 
 ## 19. Copy2 POINT-STAR policy evaluator — exact-head CI evidence
 
-- Implementation and tests: [Copy2 POINT-STAR implementation](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/blob/main/palang_gpr/point_movement.py) and [tests](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/blob/main/tests/test_point_movement.py).
-- Candidate PR: [Copy2 PR #26](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/pull/26), merged as `0bbc3f210fbab0bc359744b317131bf6ec058f60`.
+- Implementation and tests: [Copy2 POINT-STAR implementation](https://github.com/PRIVATE_RAHM_COPY2/blob/main/palang_gpr/point_movement.py) and [tests](https://github.com/PRIVATE_RAHM_COPY2/blob/main/tests/test_point_movement.py).
+- Candidate PR: [Copy2 PR #26]([private RAHM evidence reference withheld]), merged as `0bbc3f210fbab0bc359744b317131bf6ec058f60`.
 - Exact tested PR head: `7c667983abac129040d28ceeef1f74f116b828e6`.
 - Hosted CI receipt: [PALANG-POINT-STAR-CI-COPY2-PR26-20261202-001](../POINT-MOVEMENT/POINT-STAR-COPY2-CI-RECEIPT-20261202-001.md).
-- Workflow run `46831149895`, job `143288245994`: **34/34 tests PASS** (8 switch + 7 event envelope + 19 reversible movement); PR event identity check PASS. Exact-head job log independently read back.
+- Workflow run `[private receipt identifier withheld]`, job `143288245994`: **34/34 tests PASS** (8 switch + 7 event envelope + 19 reversible movement); PR event identity check PASS. Exact-head job log independently read back.
 - The pure model enforces one-step backward read-only tracing, one-step forward proposal preparation, owner-selected PR→PL only with ON and proof, PL→PR proposal return, and same-task/source/scope idempotency. OFF permits proposal preparation only; it blocks GPR transfer and PR→PL acceptance.
 - This is a tested decision-policy model in Copy2, not a production Publisher Effect or persistent authenticated owner switch. No live transfer, automatic ON, or live PR→PL dispatch is claimed.
 
@@ -202,8 +202,28 @@ PL remains under only the owner's authority and Palang Yaar's bounded technical 
 
 ## 24. POINT-STAR hardening — latched ERROR_OFF and cross-platform proposal paths
 
-Copy2 implementation PR [#30](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/pull/30) is merged as `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. Its exact tested PR head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc` passed **63/63 tests** in GitHub Actions run `46842337112`, job `143325861497`; the event identity guard also passed. See the [exact-head hardening receipt](../POINT-MOVEMENT/POINT-STAR-ERROR-LATCH-PATH-HARDENING-CI-RECEIPT-20261202-001.md).
+Copy2 implementation PR [#30]([private RAHM evidence reference withheld]) is merged as `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. Its exact tested PR head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc` passed **63/63 tests** in GitHub Actions run `[private receipt identifier withheld]`, job `143325861497`; the event identity guard also passed. See the [exact-head hardening receipt](../POINT-MOVEMENT/POINT-STAR-ERROR-LATCH-PATH-HARDENING-CI-RECEIPT-20261202-001.md).
 
 - `ERROR_OFF` is a latched failure state. Restored connectivity alone cannot downgrade it to ordinary `OFF`; repair, positive/negative tests, exact-SHA read-back, recovery proof and a separate owner decision are still required.
 - External-agent proposal scopes reject POSIX traversal, Windows drive/UNC/backslash paths, empty/dot path components and percent-encoded traversal tokens.
 - This is proof of the pure policy evaluator and in-memory fixtures, not a persistent production switch, physical network cut, filesystem sandbox or live cross-repository Publisher Effect.
+
+## 25. EVT-0329 — Delegated technical execution, retained owner decision
+
+- Source event: [EVT-0329](../../architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md).
+- Time binding: [TIME-BINDING-EVT-0329](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0329-DELEGATED-EXECUTION-2026-12-03.md).
+- Authority source remains the owner, احمد نژادحسینی. Palang Yaar may choose the technical sequence and execute bounded analysis, design, implementation, tests, evidence collection, read-back, and recovery within the delegated repository scope.
+- OUT is the root-directed task/package route. IN is the result/evidence/defect/recovery return route. Both remain on this single GPR contract and the existing Connection ID.
+- OUT and IN share exactly one ON/OFF state. OFF blocks both transfer directions and PL dispatch while preserving state and receipts. Read-only inspection and local proposal preparation may continue; they do not count as a transfer.
+- ON only enables the shared route. It does not authenticate endpoints, widen path scope, approve a PR, bypass protection, or authorize promotion. Exact endpoint/ref/SHA/scope checks and any required owner gate still apply.
+- IN returns information, never owner authority. A returned PR, passing CI, successful read-back, or technical recommendation is not itself owner approval.
+- The owner's delegation removes the need for repeated confirmation of ordinary technical steps within the stated scope; it does not authorize Palang Yaar to impersonate the owner or create an approving review on the owner's behalf.
+- Decision-ready PR returns use the same owner decision record: recommendation; target PR and exact head SHA; base SHA; scope/files; tests and CI; independent read-back; risks and rollback/recovery; owner decision `APPROVE / HOLD / REJECT`. The decision remains pending until authentically supplied by the owner where required.
+- The model default remains OFF. This addendum does not claim production Publisher Effect, persistent ON/OFF enforcement, or live cross-repository transfer.
+
+
+## Owner delivery invariant — one owner, two paths, one connection (2026-12-04)
+
+Canonical child anchor: [0.0 owner delivery principle](../../0.0/anchors/PALANG-0.0-OWNER-DELIVERY-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-20261204-001.md). Sanitized Behavior Observatory mirror: [owner delivery principle](../BEHAVIOR-OBSERVATORY/OWNER-DELIVERY-PRINCIPLE-ONE-OWNER-TWO-PATHS-ONE-CONNECTION-2026-12-04.md).
+
+**ONE OWNER · TWO PATHS · ONE CONNECTION.** One owner decision surface; OUT and IN remain separate secure authorization and evidence paths; both share the existing Connection ID and one ON/OFF/ERROR_OFF state. A single compound owner authorization is valid only after the protected owner-side mechanism cryptographically binds both manifests and the exact merge target. Until then, current direction-specific fresh authorizations remain mandatory. Merge follows validation and independent read-back. This is a sanitized MASTER proposal mirror, not runtime activation or merge authority.

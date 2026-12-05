@@ -86,8 +86,32 @@ An external agent with a verified identity receipt and owner admission may submi
 
 ## 14. POINT-STAR hardening read-back
 
-Copy2 PR [#30](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint/pull/30) merged with exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`, merge SHA `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. GitHub Actions run `46842337112` / job `143325861497` passed **63 tests** and the exact PR identity guard.
+Copy2 PR [#30]([private RAHM evidence reference withheld]) merged with exact tested head `f1eb6840b06dd3c4175b267d76ce28ff71c7eedc`, merge SHA `beb11599ade5e38a157cf37d9bd95cf4648e9ab5`. GitHub Actions run `[private receipt identifier withheld]` / job `143325861497` passed **63 tests** and the exact PR identity guard.
 
 The daily task engine must preserve `ERROR_OFF` as a latched state after reconnect and reject unsafe external-agent path scope across POSIX, Windows, UNC and percent-encoded forms. The engine may resume observability and read-only reconciliation; it may not clear the error latch, restore ON, accept PR→PL or promote. Only the owner can authorize restoration on the same Connection ID after tests, exact read-back and recovery proof.
 
 Receipt: [POINT-STAR ERROR_OFF/path hardening exact-head CI](../POINT-MOVEMENT/POINT-STAR-ERROR-LATCH-PATH-HARDENING-CI-RECEIPT-20261202-001.md). Runtime and live Publisher Effect remain NOT VERIFIED.
+
+## 15. EVT-0329 — Operational delegation and owner decision return
+
+- Source event: [EVT-0329](../../architecture/BEHAVIOR-TRACE/EVT-0329-OWNER-DELEGATED-EXECUTION-AUTHORITY-2026-12-03.md).
+- Time binding: [TIME-BINDING-EVT-0329](../../architecture/BEHAVIOR-TRACE/TIME-BINDING-EVT-0329-DELEGATED-EXECUTION-2026-12-03.md).
+- Palang Yaar may independently select the safe technical sequence and complete ordinary in-scope work: inspect, reconcile, implement on authorized branches, test, read back, recover, and update the living MAIN register.
+- Do not ask the owner to approve each ordinary technical tool call when it is within the recorded scope. Stop and report a concrete blocker when a real credential, permission, independent review, destructive change, protected-branch promotion, or owner-only authorization is required.
+- The role boundary stays fixed: MAIN/Copy1 is the mother and decision register; MASTER is the foundational mirror; Copy2/RAHM is implementation/test/recovery; Copy3 is the observation and candidate lane. No new host is assumed or admitted.
+- Every completed task returns a pinned package containing event/time links, parent root and NEXT-051, repository role/ref, exact commit and blob SHAs, tests/CI, independent read-back, known limitations, recovery pointer, and recommended next action.
+- When a genuine owner decision is needed, show the preferred decision form with exact target PR/head SHA and the unfilled `APPROVE / HOLD / REJECT` field. Never fill it in as the owner.
+- No extra queue, Connection ID, Publisher Effect, or switch is created. Production switch remains NOT VERIFIED; no automatic ON.
+
+
+## 18. Owner-first host readiness and MASTER training laboratory
+
+- Copy3 open intake: [COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001](../COPY3-OPEN-PROPOSAL-INTAKE-AND-PALANG-FIRST-TRIAGE-001.md). Any contributor may submit a public PR; that does not grant PL or private-repository access.
+- MASTER training lane: [PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001](../HOST-READINESS/PALANG-YAAR-HOST-TRAINING-AND-INDEPENDENT-ADMISSION-001.md). It adds a reference/training role while preserving MASTER's mirror role.
+- Palang Yaar acts both as technical supervisor/first-pass auditor and as a self-host simulator. The simulated identity is explicitly DECLARED_NOT_AUTHENTICATED and independent_host=false; it is not counted as the first real external host.
+- The intended stage order is Copy3 → MASTER → RAHM/Copy2 PL → MAIN owner decision. No stage is automatically accepted because an earlier stage passed.
+- New host Message 1 is identity/capability declaration only; Message 2 is issued only after owner review and pins Copy3 fork scope, source SHA, allowed paths and recovery.
+- MASTER tests positive/negative host entry, scope denial, exact-head Palang triage, bad-proposal preservation, owner-only decision and cold-start receipt recovery.
+- Host readiness remains OPEN until a genuine second provider/account/session submits from its own fork, negative access probes pass, exit/revocation is evidenced and a different process/host recovers independently.
+- Q11 Iceberg review applies to both the human and AI/host side. All external research remains evidence-tiered and owner-reviewed.
+- OFF/ERROR_OFF blocks live GPR transfer only; training, local tests, scenario exploration and audit remain possible. Live GPR/Publisher Effect remains NOT VERIFIED.
