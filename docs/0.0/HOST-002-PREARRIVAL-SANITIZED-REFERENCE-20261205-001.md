@@ -32,3 +32,16 @@ This is a sanitized proposal-branch mirror. It is not integrated into MASTER def
 - Test completion: `2026-12-05T12:00:00.918434Z` UTC.
 - 11 readiness tests and 23 route/Host-002 simulator tests PASS.
 - External-fork enforcement remains SKIPPED because no genuine external fork PR was submitted. This is not a real Host-2 admission.
+
+
+## Passive-use clarification and latest Copy3 validation
+
+Ordinary HOST-002 use is passive: the host may simply read and use the public, sanitized Copy3 architecture. No PR, report, code change, implementation, credential, or special setup is required. A fork-based text report is optional and applies only if the host voluntarily reports a reproducible defect or observation.
+
+- Latest Copy3 proposal HEAD: `8e13ac8074fd897d84a7aebed4c088584c433c2f`.
+- Exact-head Copy3 CI run: [47517582550](https://github.com/ahmadnezhadhosseini64-cloud/palang-footprint-lab/actions/runs/47517582550), run #49 — SUCCESS.
+- The exact-copy checkout, exact-head assertion, Python setup, architecture/host-intake test step and no-auto-promotion step all completed successfully.
+- The fork-only enforcement step was SKIPPED because this was not a real external-fork PR.
+- Detailed test log/count was not returned by the connected log endpoint for this run; no numeric test count is asserted here.
+
+No real HOST-002 is authenticated or admitted. Actual fork PR, independent negative-access probes, live GPR/IN/OUT, ACK, and cold-start remain NOT VERIFIED.
